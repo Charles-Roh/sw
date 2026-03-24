@@ -1,0 +1,2992 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="처음 접하는 학습자도 산업기사 수준까지 단계적으로 완성하는 통신공학 수험서. 기초 개념부터 실전 시험까지 30차시, 1,050문제로 완벽 대비.">
+      
+      
+        <meta name="author" content="노용철TV (EduFlow)">
+      
+      
+      
+        <link rel="prev" href="../chapter22/">
+      
+      
+        <link rel="next" href="../chapter24/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.4">
+    
+    
+      
+        <title>안테나와 전파 - 신호를 공중으로 날리기 - 한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#-" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" class="md-header__button md-logo" aria-label="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              안테나와 전파 - 신호를 공중으로 날리기
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="공유" aria-label="공유" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] 통신공학 기초 완성
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter09/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] 통신이론의 핵심 이해
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../chapter17/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [2권] 디지털 통신 기술 완성
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter25/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] 정보통신 네트워크 기초
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" class="md-nav__button md-logo" aria-label="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] 통신공학 기초 완성
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] 통신공학 기초 완성
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    이 책으로 당신이 도달할 목표 - 학습 로드맵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    처음 만나는 전기·전자 기초 - 전압, 전류, 저항의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    회로의 기본 법칙 - 복잡한 회로를 단순하게 풀기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    축하합니다! 기초 전기 단계 완료 - 중간 점검 및 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호와 파동의 세계로 - AC 회로와 임피던스 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    전송선로와 임피던스 매칭 - 신호 손실 없이 전송하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    필터, 증폭기, 전원 - 통신 설비의 핵심 부품들
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신공학 기초 마스터 완료 - 실전 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] 통신이론의 핵심 이해
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] 통신이론의 핵심 이해
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호와 스펙트럼의 이해 - 신호를 눈으로 보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    음성을 전기 신호로 - 아날로그 변조의 기초
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FM·PM 변조와 주파수 이용 효율 비교
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 시대로의 전환 - 디지털 변조 입문
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QAM과 고속 통신 - 더 많은 정보를 한번에
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호 복합 전송의 핵심 - 다중화 기술 (FDM, TDM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    잡음과 신호의 싸움 - 신호 품질과 잡음 이론
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신이론 마스터 완료 - 신호부터 전송까지 실전 종합
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [2권] 디지털 통신 기술 완성
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [2권] 디지털 통신 기술 완성
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 신호의 출발점 - 펄스 변조의 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신 채널의 손상으로부터 보호 - 채널 부호화
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    혼자서도 할 수 있는 신호 압축 - 손실 압축과 무손실 압축
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    정보 보안의 기초 - 암호화와 인증의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter21/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    축하합니다! 디지털 통신 기초 마스터 - 중간 점검
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    미래의 통신 기술 - 광통신 입문
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    안테나와 전파 - 신호를 공중으로 날리기
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    안테나와 전파 - 신호를 공중으로 날리기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 이 장을 시작하기 전에
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장의 학습 목표
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 미리 확인해요 (선수 지식 체크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 (하나씩 차근차근)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 (하나씩 차근차근)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 안테나는 왜 필요할까요?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 1: 안테나는 왜 필요할까요?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 시작해볼게요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 기본 안테나의 길이와 파장 관계
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 2: 기본 안테나의 길이와 파장 관계">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 시작해볼게요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-gain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 안테나의 주요 특성 - 이득(Gain)과 지향성
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 3: 안테나의 주요 특성 - 이득(Gain)과 지향성">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 시작해볼게요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 프리스 방정식 - 거리에 따른 신호 감쇠
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 4: 프리스 방정식 - 거리에 따른 신호 감쇠">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 시작해볼게요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔧 직접 해봐요
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 직접 해봐요">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습: 안테나 파장 계산 &amp; 링크 예산 분석
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="실습: 안테나 파장 계산 &amp; 링크 예산 분석">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-wifi-24ghz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 1: WiFi 2.4GHz 안테나 길이 계산
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 2: 안테나 이득과 송신 전력 파악
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-10m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 3: 경로 손실 계산 (거리 10m일 때)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-10m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 4: 수신 신호 강도 계산 (10m 거리)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 5: 최대 수신 거리 계산
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 6: 시뮬레이션 - 거리별 신호 강도 비교
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ 자주 묻는 질문 &amp; 막혔을 때
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 이 장에서 배운 것 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🤔 스스로 점검해봐요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 다음 장 미리보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter24/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 통신 기술 완벽 마스터 - 실전 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] 정보통신 네트워크 기초
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] 정보통신 네트워크 기초
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter25/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    데이터 통신의 시작 - 정보통신 시스템의 기본 구조
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter26/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    일곱 층의 연결 - OSI 7계층 모델 완전 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    인터넷의 기반 - TCP/IP 프로토콜 스택
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LAN과 WAN - 규모에 따른 네트워크 구분
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter29/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호의 변환 기술 - 교환 방식과 다중화 기술
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    당신의 최종 성취 - 정보통신 실전 종합 문제풀이 및 합격 전략
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 이 장을 시작하기 전에
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장의 학습 목표
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 미리 확인해요 (선수 지식 체크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 (하나씩 차근차근)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 (하나씩 차근차근)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 안테나는 왜 필요할까요?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 1: 안테나는 왜 필요할까요?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 시작해볼게요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 기본 안테나의 길이와 파장 관계
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 2: 기본 안테나의 길이와 파장 관계">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 시작해볼게요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-gain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 안테나의 주요 특성 - 이득(Gain)과 지향성
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 3: 안테나의 주요 특성 - 이득(Gain)과 지향성">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 시작해볼게요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 프리스 방정식 - 거리에 따른 신호 감쇠
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 4: 프리스 방정식 - 거리에 따른 신호 감쇠">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 시작해볼게요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔧 직접 해봐요
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 직접 해봐요">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습: 안테나 파장 계산 &amp; 링크 예산 분석
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="실습: 안테나 파장 계산 &amp; 링크 예산 분석">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-wifi-24ghz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 1: WiFi 2.4GHz 안테나 길이 계산
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 2: 안테나 이득과 송신 전력 파악
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-10m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 3: 경로 손실 계산 (거리 10m일 때)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-10m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 4: 수신 신호 강도 계산 (10m 거리)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 5: 최대 수신 거리 계산
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        단계 6: 시뮬레이션 - 거리별 신호 강도 비교
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ 자주 묻는 질문 &amp; 막혔을 때
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 이 장에서 배운 것 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🤔 스스로 점검해봐요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 다음 장 미리보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="네비게이션" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../chapter17/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Part 3 - [2권] 디지털 통신 기술 완성
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="-">📡 안테나와 전파 - 신호를 공중으로 날리기<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="_1">🚀 이 장을 시작하기 전에<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>스마트폰으로 유튜브를 시청할 때, WiFi 공유기의 안테나 막대가 어떤 역할을 하는지 생각해본 적 있나요? 바로 <strong>전기 신호를 전자파로 변환해서 공중으로 날려보내는</strong> 일을 합니다. </p>
+<p>이 장에서는 신호를 전파로 변환하는 <strong>안테나의 신비로운 세계</strong>에 들어갑니다. 안테나가 어떻게 동작하는지, 전파가 거리에 따라 얼마나 약해지는지를 배우게 되면, 무선 통신 시스템의 핵심을 이해할 수 있게 돼요!</p>
+<blockquote>
+<p><strong>이 장을 배우면 할 수 있는 일:</strong>
+- 📻 안테나가 왜 특정한 길이여야 하는지 알게 돼요
+- 📊 신호가 먼 거리에서 얼마나 약해지는지 계산할 수 있어요
+- 🎯 수신 가능 거리를 예측할 수 있어요</p>
+</blockquote>
+<hr />
+<h2 id="_2">🎯 이 장의 학습 목표<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>이 장을 마치면 여러분은:</p>
+<ul>
+<li>✅ <strong>안테나의 동작 원리</strong>를 설명할 수 있습니다</li>
+<li>✅ <strong>안테나의 주요 특성</strong>(길이, 이득, 지향성)을 이해할 수 있습니다</li>
+<li>✅ <strong>프리스 방정식</strong>으로 거리에 따른 신호 감쇠를 계산할 수 있습니다</li>
+<li>✅ <strong>링크 예산</strong> 개념으로 통신 가능 거리를 예측할 수 있습니다</li>
+</ul>
+<p>⏰ <strong>예상 학습 시간</strong>: 약 2시간 30분</p>
+<hr />
+<h2 id="_3">🔑 미리 확인해요 (선수 지식 체크)<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>다음 개념들이 떠올라야 이 장을 수월하게 진행할 수 있습니다:</p>
+<blockquote>
+<p>아래 내용이 익숙하지 않다면 [이전 장: 변조와 복조] 또는 [디지털 신호 처리]를 먼저 복습해주세요.
+- <strong>전기 신호와 전자파</strong>: 전기 신호는 케이블을 통해 흐르는 진동이고, 전자파는 공중을 통해 퍼지는 진동입니다
+- <strong>주파수와 파장</strong>: 주파수가 높을수록 파장은 짧아집니다 (파장 = 빛의 속도 ÷ 주파수)
+- <strong>dB(데시벨)</strong>: 신호 크기를 로그 스케일로 나타내는 단위입니다 (배경 이해 정도면 충분합니다)</p>
+</blockquote>
+<hr />
+<h2 id="_4">📚 핵심 개념 (하나씩 차근차근)<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<h3 id="1">개념 1: 안테나는 왜 필요할까요?<a class="headerlink" href="#1" title="Permanent link">&para;</a></h3>
+<h4 id="_5">쉽게 시작해볼게요<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h4>
+<p>안테나를 이해하기 위해 물리 시간의 파동을 떠올려보세요.</p>
+<p><strong>[비유]</strong> 안테나는 마치 <strong>연못에 돌을 던져서 물결을 일으키는 손</strong>과 같아요. 전기 신호(돌)를 건네받으면, 이를 <strong>전자파(물결)</strong>로 변환해서 공중에 퍼뜨립니다.</p>
+<h4 id="_6">정확한 설명<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h4>
+<p>우리가 이전 장에서 만든 신호는 <strong>케이블을 통해 흘러다니는 전기 신호</strong>일 뿐입니다. 하지만 신호를 먼 거리로 보내려면:</p>
+<p><strong>케이블만으로는 부족합니다</strong> ❌
+- 케이블을 수 km 깔아야 하고, 신호가 약해집니다
+- 이동 기기에는 케이블이 실용적이지 않습니다</p>
+<p><strong>전자파로 변환해야 합니다</strong> ✅
+- 전자파는 공중을 빠르게 전파됩니다
+- 안테나만 있으면 되므로 이동하기 쉽습니다</p>
+<p>안테나는 <strong>전기 신호를 전자파로 변환하고, 역으로 전자파를 전기 신호로 변환하는 장치</strong>입니다.</p>
+<h4 id="_7">구체적 예시<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h4>
+<ul>
+<li>📱 스마트폰의 작은 금속 기판 = WiFi 안테나</li>
+<li>📺 TV 뒤의 토끼귀 모양 = 지상파 TV 안테나</li>
+<li>🛰️ 위성 통신의 파라볼라 안테나 = 신호를 모아주는 큰 안테나</li>
+</ul>
+<blockquote>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?</p>
+<p><strong>Q: 안테나가 필요한 이유를 한 문장으로 설명할 수 있나요?</strong></p>
+<p>A: "안테나는 전기 신호를 공중에 퍼질 수 있는 전자파로 바꿔주는 장치다"</p>
+<ul>
+<li>✅ 설명할 수 있다면 → 다음으로 넘어가세요!</li>
+<li>❓ 아직 헷갈린다면 → "전기 신호 → 전자파 변환"만 기억하세요!</li>
+</ul>
+</blockquote>
+<hr />
+<h3 id="2">개념 2: 기본 안테나의 길이와 파장 관계<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<h4 id="_8">쉽게 시작해볼게요<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h4>
+<p><strong>[비유]</strong> 기타 줄을 떠올려보세요. 특정 길이로 튕기면 특정 높이의 소리가 나옵니다. 안테나도 정확히 같습니다!</p>
+<h4 id="_9">정확한 설명<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h4>
+<p>안테나는 <strong>특정 길이</strong>일 때 가장 효율적으로 동작합니다. 그 길이는 <strong>파장</strong>과 밀접한 관련이 있습니다.</p>
+<p><strong>가장 기본적인 안테나들:</strong></p>
+<p><strong>1) 1/4 파장(Quarter-wave) 안테나</strong>
+- 길이 = 파장 ÷ 4
+- 가장 간단하고 효율적입니다
+- 예: 2.4GHz WiFi의 경우 파장 ≈ 12.5cm이므로, 1/4 파장 안테나 ≈ <strong>3.1cm</strong></p>
+<p><strong>2) 1/2 파장(Half-wave) 다이폴 안테나</strong>
+- 길이 = 파장 ÷ 2
+- 양쪽 끝에서 신호를 방사합니다
+- 1/4 안테나보다 조금 더 효율적입니다
+- 예: 2.4GHz의 경우 길이 ≈ <strong>6.2cm</strong></p>
+<p><strong>파장 계산 공식</strong> (꼭 외울 필요는 없습니다!)</p>
+<p>$$\text{파장(m)} = \frac{300,000,000 \text{ m/s}}{\text{주파수(Hz)}}$$</p>
+<p>더 간단하게:</p>
+<p>$$\text{파장(cm)} = \frac{30,000}{\text{주파수(MHz)}}$$</p>
+<h4 id="_10">구체적 예시<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h4>
+<ul>
+<li>📡 <strong>FM 라디오</strong> (약 100MHz): 파장 ≈ 3m → 1/4 안테나 ≈ 75cm (손가락 정도 크기)</li>
+<li>📱 <strong>LTE 통신</strong> (약 2GHz): 파장 ≈ 15cm → 1/4 안테나 ≈ 3.75cm (매우 작음)</li>
+<li>🛰️ <strong>위성 통신</strong> (약 10GHz): 파장 ≈ 3cm → 1/4 안테나 ≈ 7.5mm (눈에 띄지 않음)</li>
+</ul>
+<blockquote>
+<p>📌 <strong>핵심만 기억하세요</strong></p>
+<p>주파수가 높을수록 → 파장이 짧아집니다 → 안테나가 작아집니다!</p>
+<p>이것이 왜 최신 스마트폰은 안테나가 눈에 띄지 않는지를 설명합니다.</p>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?</p>
+<p><strong>Q: 왜 안테나는 특정 길이여야 할까요?</strong></p>
+<p>A: "파장의 1/4 또는 1/2 길이일 때 공명 현상이 일어나서 효율적으로 전파를 방사하기 때문"</p>
+<ul>
+<li>✅ 설명할 수 있다면 → 다음으로 넘어가세요! 잘하고 계세요! 💪</li>
+<li>❓ 아직 어렵다면 → "안테나 길이 = 파장의 1/4 또는 1/2"만 기억하세요!</li>
+</ul>
+</blockquote>
+<hr />
+<h3 id="3-gain">개념 3: 안테나의 주요 특성 - 이득(Gain)과 지향성<a class="headerlink" href="#3-gain" title="Permanent link">&para;</a></h3>
+<h4 id="_11">쉽게 시작해볼게요<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h4>
+<p><strong>[비유]</strong> 횃불을 생각해보세요. 한 방향으로 집중된 빛은 멀리 간다 (이득 ↑). 하지만 사방으로 퍼지면 가까이만 보인다 (이득 ↓).</p>
+<p>안테나도 마찬가지입니다. 신호를 <strong>한 방향으로 집중</strong>시킬수록 더 멀리 보낼 수 있어요.</p>
+<h4 id="_12">정확한 설명<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h4>
+<p><strong>안테나 이득(Antenna Gain)</strong>
+- 정의: 기준이 되는 안테나(등방성 안테나)보다 <strong>몇 배 강하게</strong> 신호를 방사하는가
+- 단위: <strong>dBi</strong>(데시벨 아이소트로픽, 등방성 기준) 또는 <strong>dBd</strong>(다이폴 기준)
+- 이득이 높을수록 → 먼 거리까지 신호가 갑니다</p>
+<p><strong>안테나 지향성(Directivity)</strong>
+- 정의: 신호를 어느 정도로 특정 방향에 집중시키는가
+- 전방향 안테나 = 사방으로 고르게 방사
+- 지향성 안테나 = 앞쪽으로만 집중해서 방사</p>
+<h4 id="_13">구체적 예시<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h4>
+<p><strong>전방향 안테나 (Omnidirectional)</strong>
+- 이득: 약 0~2 dBi
+- 용도: WiFi 라우터, 무선 마이크
+- 특징: 사방 모두에서 신호를 받을 수 있어요
+- 🏠 가정용 WiFi가 이 형태입니다</p>
+<p><strong>지향성 안테나 (Directional)</strong>
+- 이득: 10~20 dBi
+- 용도: 위성 통신, 무선 백홀(기지국 간 통신)
+- 특징: 특정 방향으로만 신호를 강하게 보냅니다
+- 🛰️ 위성 접시 안테나가 이 형태입니다</p>
+<blockquote>
+<p>📌 <strong>이득이 3dB 높아진다는 것은?</strong></p>
+<p>dB는 로그 스케일이므로:
+- <strong>3dB ↑</strong> = 신호 세기 약 <strong>2배</strong> 증가
+- <strong>10dB ↑</strong> = 신호 세기 약 <strong>10배</strong> 증가</p>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?</p>
+<p><strong>Q: 안테나 이득이 높다는 것이 의미하는 바는?</strong></p>
+<p>A: "같은 전력으로도 신호를 더 먼 거리까지 보낼 수 있다는 뜻"</p>
+<ul>
+<li>✅ 이해된다면 → 다음 개념으로 넘어가세요!</li>
+<li>❓ 아직 헷갈린다면 → "이득이 높을수록 멀리 보낼 수 있다"만 기억하세요!</li>
+</ul>
+</blockquote>
+<hr />
+<h3 id="4-">개념 4: 프리스 방정식 - 거리에 따른 신호 감쇠<a class="headerlink" href="#4-" title="Permanent link">&para;</a></h3>
+<h4 id="_14">쉽게 시작해볼게요<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h4>
+<p><strong>[비유]</strong> 동전을 물에 던집니다. 떨어진 파동(물결)은 사방으로 퍼지면서 점점 약해집니다. 멀리 있는 사람은 작은 물결만 느껴요.</p>
+<p>전자파도 정확히 같습니다!</p>
+<h4 id="_15">정확한 설명<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h4>
+<p>신호가 안테나에서 방사된 후, 공중을 통해 퍼지면서 점점 약해집니다. 이를 <strong>자유 공간 경로 손실(Free Space Path Loss)</strong>이라 합니다.</p>
+<p><strong>프리스 방정식 (Friis Equation)</strong></p>
+<p>$$\text{경로 손실(dB)} = 20 \log_{10}(f) + 20 \log_{10}(d) + 20 \log_{10}(4\pi/c) - G_t - G_r$$</p>
+<p>너무 복잡하니 <strong>실용적인 형태</strong>로 다시 쓰면:</p>
+<p>$$\text{수신 신호 강도(dBm)} = \text{송신 전력(dBm)} + G_t + G_r - \text{경로 손실(dB)}$$</p>
+<p>여기서:
+- <strong>송신 전력</strong>: 몇 dBm으로 신호를 보내는가
+- <strong>$G_t$</strong>: 송신 안테나 이득 (dBi)
+- <strong>$G_r$</strong>: 수신 안테나 이득 (dBi)
+- <strong>경로 손실</strong>: 거리와 주파수에 따라 신호가 약해지는 정도</p>
+<p><strong>경로 손실 계산 (간단한 버전)</strong></p>
+<p>$$\text{경로 손실(dB)} = 20 \log_{10}(f_{MHz}) + 20 \log_{10}(d_{km}) + 32.45$$</p>
+<p>또는 더 간단하게:</p>
+<p>$$\text{경로 손실(dB)} \approx 20 \log_{10}(f) + 20 \log_{10}(d) + \text{상수}$$</p>
+<p><strong>의미:</strong>
+- 거리가 <strong>2배</strong>가 되면 → 손실이 약 <strong>6dB 증가</strong> (신호 강도 1/4)
+- 주파수가 <strong>2배</strong>가 되면 → 손실이 약 <strong>6dB 증가</strong> (신호 강도 1/4)</p>
+<h4 id="_16">구체적 예시<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h4>
+<p><strong>상황</strong>: 2.4GHz WiFi 신호, 거리 10m</p>
+<p>거친 계산:
+- 주파수 항: $20 \log_{10}(2400) \approx 67.6$ dB
+- 거리 항: $20 \log_{10}(10) \approx 20$ dB
+- 상수: 약 32.45 dB
+- <strong>총 경로 손실 ≈ 120 dB</strong></p>
+<p>만약 송신 전력이 20dBm(100mW)이고 안테나 이득이 2dBi씩이라면:
+- 수신 신호 = 20 + 2 + 2 - 120 = <strong>-96 dBm</strong></p>
+<blockquote>
+<p>📌 <strong>계산이 복잡하다면?</strong></p>
+<p>온라인 계산기(Path Loss Calculator)를 사용해도 괜찮습니다!
+중요한 것은:
+- 거리 2배 = 신호 6dB 약해짐
+- 주파수 2배 = 신호 6dB 약해짐</p>
+<p>이 두 가지만 기억하세요!</p>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?</p>
+<p><strong>Q: 거리가 멀어질수록 신호가 약해지는 이유는?</strong></p>
+<p>A: "전자파가 거리에 따라 사방으로 퍼지면서 에너지가 분산되기 때문"</p>
+<ul>
+<li>✅ 이해된다면 → 다음 실습으로 넘어가세요!</li>
+<li>❓ 아직 어렵다면 → "거리 2배 = 신호 1/4"만 기억하세요!</li>
+</ul>
+</blockquote>
+<hr />
+<h2 id="_17">🔧 직접 해봐요<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h2>
+<h3 id="_18">실습: 안테나 파장 계산 &amp; 링크 예산 분석<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h3>
+<p><strong>이 실습의 목표</strong>: 실제 WiFi 시스템에서 수신 가능 거리를 계산해봅시다</p>
+<p><strong>준비물</strong>: 
+- 계산기 (또는 스마트폰 계산 앱)
+- 종이와 연필 (또는 메모장)
+- 선택: 온라인 Path Loss 계산기</p>
+<hr />
+<h4 id="1-wifi-24ghz"><strong>단계 1: WiFi 2.4GHz 안테나 길이 계산</strong><a class="headerlink" href="#1-wifi-24ghz" title="Permanent link">&para;</a></h4>
+<p><strong>목표</strong>: 2.4GHz WiFi 라우터의 1/4 파장 안테나가 몇 cm여야 하는지 계산해봅시다.</p>
+<p><strong>계산 단계</strong>:</p>
+<ol>
+<li>
+<p>파장 계산 공식 회상:
+   $$\text{파장(cm)} = \frac{30,000}{\text{주파수(MHz)}}$$</p>
+</li>
+<li>
+<p>2.4GHz = 2,400MHz를 대입:
+   $$\text{파장(cm)} = \frac{30,000}{2,400} = 12.5 \text{ cm}$$</p>
+</li>
+<li>
+<p>1/4 파장 안테나:
+   $$\text{길이} = \frac{12.5}{4} = 3.125 \text{ cm} \approx \mathbf{3.1 \text{ cm}}$$</p>
+</li>
+</ol>
+<blockquote>
+<p>✅ <strong>확인</strong>: 계산이 끝났나요?</p>
+<p>여러분의 라우터나 스마트폰 뒷면의 작은 금속 막대가 약 3~4cm 크기일 겁니다. 바로 이것이 WiFi 안테나예요!</p>
+</blockquote>
+<hr />
+<h4 id="2_1"><strong>단계 2: 안테나 이득과 송신 전력 파악</strong><a class="headerlink" href="#2_1" title="Permanent link">&para;</a></h4>
+<p><strong>목표</strong>: 실제 WiFi 시스템 파라미터를 정리해봅시다.</p>
+<p><strong>표준적인 WiFi 라우터 스펙</strong>:</p>
+<ul>
+<li>송신 전력: <strong>20dBm</strong> (100mW, 일반적인 규제 제한)</li>
+<li>송신 안테나 이득: <strong>2dBi</strong> (전방향 안테나)</li>
+<li>수신 안테나 이득: <strong>2dBi</strong> (같은 안테나 사용)</li>
+<li>수신 민감도: <strong>-90dBm</strong> (신호가 이 정도까지 약해지면 끊어짐)</li>
+</ul>
+<blockquote>
+<p>✅ <strong>확인</strong>: 파라미터를 다 써내렸나요?</p>
+<p>이 정보는 다음 단계에서 사용합니다.</p>
+</blockquote>
+<hr />
+<h4 id="3-10m"><strong>단계 3: 경로 손실 계산 (거리 10m일 때)</strong><a class="headerlink" href="#3-10m" title="Permanent link">&para;</a></h4>
+<p><strong>목표</strong>: 10m 거리에서의 경로 손실을 계산합시다.</p>
+<p><strong>주어진 조건</strong>:
+- 주파수: 2,400MHz (2.4GHz)
+- 거리: 10m</p>
+<p><strong>계산식</strong>:
+$$\text{경로 손실(dB)} = 20 \log_{10}(f_{MHz}) + 20 \log_{10}(d_{km}) + 32.45$$</p>
+<p><strong>단계별 계산</strong>:</p>
+<ol>
+<li>
+<p>주파수 항: $20 \log_{10}(2,400) = 20 \times 3.38 = 67.6$ dB</p>
+</li>
+<li>
+<p>거리 항: 10m = 0.01km이므로
+   $$20 \log_{10}(0.01) = 20 \times (-2) = -40 \text{ dB}$$</p>
+</li>
+</ol>
+<p>아, 음수가 나왔네요. 더 간단한 방법을 쓰겠습니다:</p>
+<p>거리를 미터 단위로 직접 쓰면:
+   $$20 \log_{10}(10) = 20 \times 1 = 20 \text{ dB}$$</p>
+<ol>
+<li>합계:
+   $$\text{경로 손실} \approx 67.6 + 20 + 32.45 = \mathbf{120 \text{ dB}}$$</li>
+</ol>
+<blockquote>
+<p>✅ <strong>확인</strong>: 경로 손실 값을 얻었나요? (약 120dB이면 정상입니다)</p>
+<p>이 값이 거리가 멀어질수록 커진다는 것을 다음 단계에서 확인할 거예요.</p>
+</blockquote>
+<hr />
+<h4 id="4-10m"><strong>단계 4: 수신 신호 강도 계산 (10m 거리)</strong><a class="headerlink" href="#4-10m" title="Permanent link">&para;</a></h4>
+<p><strong>목표</strong>: 10m 거리에서 라우터의 신호를 얼마나 강하게 받는지 계산합시다.</p>
+<p><strong>공식</strong>:
+$$\text{수신 신호(dBm)} = \text{송신 전력} + G_t + G_r - \text{경로 손실}$$</p>
+<p><strong>대입</strong>:
+$$\text{수신 신호} = 20 + 2 + 2 - 120 = \mathbf{-96 \text{ dBm}}$$</p>
+<blockquote>
+<p>✅ <strong>확인</strong>: 수신 신호 값이 약 -96dBm인가요?</p>
+<p>라우터의 수신 민감도(-90dBm)와 비교해보세요.
+신호가 민감도보다 약간 약하므로 (신호 6dB 더 필요), 거리 10m는 약간 위험한 거리입니다.</p>
+</blockquote>
+<hr />
+<h4 id="5"><strong>단계 5: 최대 수신 거리 계산</strong><a class="headerlink" href="#5" title="Permanent link">&para;</a></h4>
+<p><strong>목표</strong>: 신호가 끊기지 않는 최대 거리를 찾아봅시다.</p>
+<p><strong>조건</strong>: 수신 신호 ≥ 수신 민감도(-90dBm)</p>
+<p>먼저 링크 마진(여유)을 계산:
+$$\text{여유(dB)} = \text{수신 신호} - \text{수신 민감도} = -96 - (-90) = -6 \text{ dB}$$</p>
+<p>음수면 신호가 부족합니다. 약간 더 가까워야 해요.</p>
+<p><strong>다시 계산해봅시다. 거리 5m일 때:</strong></p>
+<p>거리 항: $20 \log_{10}(5) = 20 \times 0.7 = 14$ dB</p>
+<p>경로 손실: $67.6 + 14 + 32.45 \approx 114$ dB</p>
+<p>수신 신호: $20 + 2 + 2 - 114 = -90$ dBm ✅ 딱 맞네요!</p>
+<blockquote>
+<p>✅ <strong>확인</strong>: 계산이 끝났나요?</p>
+<p>결론: <strong>표준 WiFi 라우터는 약 5~10m 거리에서 안정적으로 신호를 받을 수 있습니다.</strong>
+(실제로는 벽이나 간섭 때문에 더 가깝습니다)</p>
+</blockquote>
+<hr />
+<h4 id="6-"><strong>단계 6: 시뮬레이션 - 거리별 신호 강도 비교</strong><a class="headerlink" href="#6-" title="Permanent link">&para;</a></h4>
+<p><strong>목표</strong>: 거리가 2배가 될 때마다 신호가 어떻게 약해지는지 확인해봅시다.</p>
+<p><strong>거리 변화에 따른 신호 감쇠</strong>:</p>
+<ul>
+<li><strong>거리 5m</strong>: 경로 손실 114dB → 수신 신호 -90dBm</li>
+<li><strong>거리 10m</strong>: 경로 손실 120dB → 수신 신호 -96dBm</li>
+<li><strong>거리 20m</strong>: 경로 손실 126dB → 수신 신호 -102dBm</li>
+<li><strong>거리 50m</strong>: 경로 손실 134dB → 수신 신호 -110dBm</li>
+</ul>
+<p><strong>패턴 관찰</strong>:
+- 거리 2배 증가 → 경로 손실 약 6dB 증가
+- 경로 손실 6dB 증가 → 수신 신호 약 1/4로 감소 ✅</p>
+<blockquote>
+<p>🎉 <strong>잘 되셨나요?</strong> 축하해요! 방금 여러분은:</p>
+<ul>
+<li>✅ 안테나 길이를 계산했어요</li>
+<li>✅ 실제 통신 시스템을 분석했어요</li>
+<li>✅ 신호 감쇠의 규칙을 발견했어요</li>
+</ul>
+<p>이것이 바로 <strong>링크 예산(Link Budget) 분석</strong>입니다! 엔지니어들은 이 방법으로 통신 시스템의 가능 여부를 판단합니다.</p>
+</blockquote>
+<hr />
+<h2 id="_19">❓ 자주 묻는 질문 &amp; 막혔을 때<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h2>
+<details><summary>Q. 계산기로 로그(log) 값을 어떻게 계산하나요?</summary>
+
+로그는 무섭지 않습니다!
+
+**스마트폰 계산기 사용**:
+1. 과학 계산기 모드로 전환 (휴대폰을 옆으로 기울임)
+2. 숫자 입력 (예: 2400)
+3. **log10** 버튼 클릭 → 3.38이 나옵니다
+4. 20을 곱하면 67.6dB
+
+**온라인 계산**:
+- Google에서 "log10(2400)" 검색
+- 또는 "20*log10(2400)" 입력 → 67.6 나옵니다
+
+**또 다른 방법** (외우기):
+- $\log_{10}(10) = 1$ (따라서 $20 \log_{10}(10) = 20$ dB)
+- $\log_{10}(100) = 2$ (따라서 $20 \log_{10}(100) = 40$ dB)
+- 이 두 가지만 기억하면 대충 추정할 수 있습니다!
+
+</details>
+
+<details><summary>Q. dBm과 dB의 차이가 뭔가요?</summary>
+
+**dB (데시벨)**: 상대적 차이를 나타냅니다
+- "신호가 원래보다 10dB 커졌다" = 신호가 10배 강해졌다
+- 절대값이 없습니다
+
+**dBm (데시벨 밀리와트)**: 절대적 전력을 나타냅니다
+- "신호가 20dBm이다" = 절대 전력값이 정해져 있습니다
+- 0dBm = 1mW (밀리와트)
+- 30dBm = 1W (와트)
+
+**비유**: dB는 "몇 배 강한지"이고, dBm은 "정확히 몇 와트인지"입니다.
+
+</details>
+
+<details><summary>Q. 벽이나 나무가 있으면 신호가 얼마나 약해지나요?</summary>
+
+좋은 질문입니다! 이것이 **현실의 통신**입니다.
+
+실제 환경에서는:
+- **자유 공간 (벽 없음)**: 위에서 계산한 대로
+- **벽 1장**: 추가 손실 약 5~10dB
+- **콘크리트 벽**: 추가 손실 약 10~20dB
+- **금속 파이프/전자레인지**: 신호 차단
+
+따라서 실제 WiFi 범위는 계산값보다 **훨씬 짧습니다**. 2.4GHz는 주파수가 높아서 벽에 잘 흡수되어요.
+
+반면 저주파 신호(예: AM 라디오, 약 1MHz)는 벽을 잘 통과합니다. 이것이 라디오는 실내에서도 잘 들리는 이유입니다!
+
+</details>
+
+<details><summary>Q. 안테나 이득이 높으면 전기료가 더 많이 들나요?</summary>
+
+아니요! 이것은 흔한 오해입니다.
+
+안테나 이득은 **전력 소비와 관계없고**, 같은 전력을 **더 효율적으로 특정 방향에 집중**시키는 것입니다.
+
+비유: 횃불과 레이저 포인터
+- 횃불 = 전방향 안테나 (많은 전력 소비, 모든 방향 조명)
+- 레이저 = 지향성 안테나 (작은 전력 소비, 특정 방향만 조명)
+
+실제로는 이득이 높은 안테나를 쓸수록 **송신 전력을 낮출 수 있어서 전력 소비가 줄어듭니다**!
+
+</details>
+
+<details><summary>Q. 5GHz WiFi가 2.4GHz보다 빠르다던데, 정말로 신호가 약하나요?</summary>
+
+정확한 질문이네요!
+
+**맞습니다. 5GHz는 신호가 더 약합니다.**
+
+이유: 프리스 방정식에서 높은 주파수 → 경로 손실 증가
+
+- 2.4GHz 경로 손실: 120dB (10m)
+- 5GHz 경로 손실: 126dB (10m) — 약 6dB 더 약함
+
+그래도 5GHz를 쓰는 이유:
+1. **더 큰 대역폭** → 더 빠른 속도 가능
+2. **간섭 적음** → 2.4GHz는 많은 기기가 사용하지만, 5GHz는 사용 기기가 적음
+3. **근거리 사용** → 거리가 가까우면 5GHz 충분합니다
+
+결론: **속도 vs 범위의 트레이드오프** — 이것이 현대 통신의 핵심입니다!
+
+</details>
+
+<details><summary>Q. 4G, 5G 신호는 어떤 주파수를 사용하나요?</summary>
+
+대표적인 주파수들:
+
+- **4G (LTE)**: 800MHz, 1.8GHz, 2.1GHz 등 여러 개
+- **5G (NR)**: 
+  - Sub-6: 3.5GHz (장거리)
+  - mmWave: 28GHz, 39GHz (단거리, 고속)
+
+5G의 mmWave(밀리미터파)는 매우 높은 주파수라서:
+- 경로 손실이 매우 크고 → 실내 침투가 어렵고
+- 거리도 짧지만 (수 백 미터) → 매우 빠릅니다!
+
+이것이 "5G는 사용할 수 있는 범위가 멀리 떨어진 곳에 설치되는 이유"입니다.
+
+</details>
+
+<hr />
+<h2 id="_20">📌 이 장에서 배운 것 정리<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h2>
+<p>🏆 <strong>오늘의 성취</strong>: 여러분은 이제 무선 통신 시스템을 과학적으로 분석할 수 있게 되었어요!</p>
+<p><strong>핵심 3가지</strong>:</p>
+<ul>
+<li>
+<p>✅ <strong>안테나의 역할</strong>: 전기 신호 ↔ 전자파 변환. 파장의 1/4 또는 1/2 길이일 때 가장 효율적</p>
+</li>
+<li>
+<p>✅ <strong>안테나 특성</strong>: 이득(신호 강도)과 지향성(방향 선택도)이 주요 특성. 높은 주파수 = 작은 안테나 가능</p>
+</li>
+<li>
+<p>✅ <strong>신호 감쇠의 법칙</strong>: 거리 2배 = 신호 1/4 감소. 프리스 방정식으로 정확히 계산 가능. 현실에는 벽의 손실도 고려해야 함</p>
+</li>
+</ul>
+<hr />
+<h2 id="_21">🤔 스스로 점검해봐요<a class="headerlink" href="#_21" title="Permanent link">&para;</a></h2>
+<p>아래 질문에 "예"라고 답할 수 있다면, 다음 장으로 넘어가도 좋아요!</p>
+<ul class="task-list">
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>안테나가 특정 길이여야 하는 이유</strong>를 설명할 수 있나요? (파장 관계)</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>프리스 방정식 없이도</strong>, 거리 2배일 때 신호가 1/4로 약해진다는 것을 이해했나요?</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>실제 WiFi 시스템</strong>에서 송신 전력, 안테나 이득, 경로 손실을 계산해봤나요?</p>
+</li>
+</ul>
+<blockquote>
+<p>💡 <strong>1-2개가 아직 어렵다면?</strong> </p>
+<p>해당 부분만 위에서 다시 읽어보세요. 계산이 어렵다면 <strong>공식보다는 개념(거리 2배 = 신호 1/4)</strong>에 집중하세요!</p>
+<p><strong>전부 어렵다면?</strong> </p>
+<p>이전 장(변조와 복조, 주파수와 파장 개념)을 한 번 더 복습하고 돌아와주세요. 천천히 해도 괜찮아요! 🙂</p>
+</blockquote>
+<hr />
+<h2 id="_22">🚀 다음 장 미리보기<a class="headerlink" href="#_22" title="Permanent link">&para;</a></h2>
+<p>다음 장에서는 <strong>"안테나 배열과 빔포밍"</strong>을 배워볼 거예요.</p>
+<p>지금까지 <strong>단일 안테나</strong>의 신호 강도를 계산했다면, 다음 장에서는:
+- 📡 여러 안테나를 함께 사용했을 때 신호가 어떻게 되는지
+- 🎯 특정 사용자 방향으로만 신호를 집중시키는 "빔포밍" 기술
+- 🏢 현대 5G 기지국이 어떻게 동작하는지</p>
+<p>을 배우게 됩니다. 오늘 배운 <strong>파장, 이득, 경로 손실</strong>이 모두 활용되는 흥미로운 기술이 기다리고 있어요! 기대되시죠? 📡✨</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 노용철TV | <a href='https://eduflow-greatsong.fly.dev/'>EduFlow</a>로 제작
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.indexes", "navigation.instant", "navigation.path", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+        <script src="../javascripts/mermaid-config.js"></script>
+      
+        <script src="../javascripts/scroll-progress.js"></script>
+      
+    
+  </body>
+</html>

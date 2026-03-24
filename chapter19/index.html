@@ -1,0 +1,2757 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="처음 접하는 학습자도 산업기사 수준까지 단계적으로 완성하는 통신공학 수험서. 기초 개념부터 실전 시험까지 30차시, 1,050문제로 완벽 대비.">
+      
+      
+        <meta name="author" content="노용철TV (EduFlow)">
+      
+      
+      
+        <link rel="prev" href="../chapter18/">
+      
+      
+        <link rel="next" href="../chapter20/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.4">
+    
+    
+      
+        <title>혼자서도 할 수 있는 신호 압축 - 손실 압축과 무손실 압축 - 한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-19" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" class="md-header__button md-logo" aria-label="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              혼자서도 할 수 있는 신호 압축 - 손실 압축과 무손실 압축
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="공유" aria-label="공유" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] 통신공학 기초 완성
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter09/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] 통신이론의 핵심 이해
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../chapter17/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [2권] 디지털 통신 기술 완성
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter25/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] 정보통신 네트워크 기초
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" class="md-nav__button md-logo" aria-label="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] 통신공학 기초 완성
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] 통신공학 기초 완성
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    이 책으로 당신이 도달할 목표 - 학습 로드맵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    처음 만나는 전기·전자 기초 - 전압, 전류, 저항의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    회로의 기본 법칙 - 복잡한 회로를 단순하게 풀기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    축하합니다! 기초 전기 단계 완료 - 중간 점검 및 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호와 파동의 세계로 - AC 회로와 임피던스 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    전송선로와 임피던스 매칭 - 신호 손실 없이 전송하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    필터, 증폭기, 전원 - 통신 설비의 핵심 부품들
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신공학 기초 마스터 완료 - 실전 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] 통신이론의 핵심 이해
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] 통신이론의 핵심 이해
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호와 스펙트럼의 이해 - 신호를 눈으로 보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    음성을 전기 신호로 - 아날로그 변조의 기초
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FM·PM 변조와 주파수 이용 효율 비교
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 시대로의 전환 - 디지털 변조 입문
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QAM과 고속 통신 - 더 많은 정보를 한번에
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호 복합 전송의 핵심 - 다중화 기술 (FDM, TDM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    잡음과 신호의 싸움 - 신호 품질과 잡음 이론
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신이론 마스터 완료 - 신호부터 전송까지 실전 종합
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [2권] 디지털 통신 기술 완성
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [2권] 디지털 통신 기술 완성
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 신호의 출발점 - 펄스 변조의 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신 채널의 손상으로부터 보호 - 채널 부호화
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    혼자서도 할 수 있는 신호 압축 - 손실 압축과 무손실 압축
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    혼자서도 할 수 있는 신호 압축 - 손실 압축과 무손실 압축
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 이 장을 시작하기 전에
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장의 학습 목표
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 미리 확인해요 (선수 지식 체크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 (하나씩 차근차근)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 (하나씩 차근차근)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 왜 압축이 필요할까? — 데이터량의 폭발
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-lossless-compression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 무손실 압축(Lossless Compression) — 정보 손실 없음
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 2: 무손실 압축(Lossless Compression) — 정보 손실 없음">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#huffman-coding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        허프만 부호(Huffman Coding) — 가장 유명한 무손실 압축
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-lossy-compression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 손실 압축(Lossy Compression) — 인간의 감각 한계를 이용
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-jpeg-mp3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: JPEG와 MP3 — 손실 압축의 실제 사례
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 4: JPEG와 MP3 — 손실 압축의 실제 사례">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#jpeg" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JPEG 이미지 압축
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mp3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MP3 음성 압축
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔧 직접 해봐요
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 직접 해봐요">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습: 직접 만들어보는 간단한 허프만 부호
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="실습: 직접 만들어보는 간단한 허프만 부호">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1단계: 데이터 빈도 세기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2단계: 가장 빈도가 낮은 두 개를 합치기 (반복)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3단계: 부호 할당하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4단계: 원본을 새 부호로 인코딩하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5단계: 압축 효과 확인하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습: 손실 압축 체험 — 이미지 품질 vs 파일 크기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="실습: 손실 압축 체험 — 이미지 품질 vs 파일 크기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1단계: 테스트 이미지 준비하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2단계: 온라인 압축 도구 사용하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3단계: 세 가지 품질로 비교하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4단계: 결론 도출하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ 자주 묻는 질문 &amp; 막혔을 때
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 이 장에서 배운 것 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🤔 스스로 점검해봐요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 다음 장 미리보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    정보 보안의 기초 - 암호화와 인증의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter21/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    축하합니다! 디지털 통신 기초 마스터 - 중간 점검
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    미래의 통신 기술 - 광통신 입문
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter23/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    안테나와 전파 - 신호를 공중으로 날리기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter24/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 통신 기술 완벽 마스터 - 실전 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] 정보통신 네트워크 기초
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] 정보통신 네트워크 기초
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter25/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    데이터 통신의 시작 - 정보통신 시스템의 기본 구조
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter26/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    일곱 층의 연결 - OSI 7계층 모델 완전 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    인터넷의 기반 - TCP/IP 프로토콜 스택
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LAN과 WAN - 규모에 따른 네트워크 구분
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter29/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호의 변환 기술 - 교환 방식과 다중화 기술
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    당신의 최종 성취 - 정보통신 실전 종합 문제풀이 및 합격 전략
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 이 장을 시작하기 전에
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장의 학습 목표
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 미리 확인해요 (선수 지식 체크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 (하나씩 차근차근)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 (하나씩 차근차근)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 왜 압축이 필요할까? — 데이터량의 폭발
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-lossless-compression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 무손실 압축(Lossless Compression) — 정보 손실 없음
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 2: 무손실 압축(Lossless Compression) — 정보 손실 없음">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#huffman-coding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        허프만 부호(Huffman Coding) — 가장 유명한 무손실 압축
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-lossy-compression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 손실 압축(Lossy Compression) — 인간의 감각 한계를 이용
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-jpeg-mp3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: JPEG와 MP3 — 손실 압축의 실제 사례
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 4: JPEG와 MP3 — 손실 압축의 실제 사례">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#jpeg" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JPEG 이미지 압축
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mp3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MP3 음성 압축
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔧 직접 해봐요
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 직접 해봐요">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습: 직접 만들어보는 간단한 허프만 부호
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="실습: 직접 만들어보는 간단한 허프만 부호">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1단계: 데이터 빈도 세기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2단계: 가장 빈도가 낮은 두 개를 합치기 (반복)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3단계: 부호 할당하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4단계: 원본을 새 부호로 인코딩하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5단계: 압축 효과 확인하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습: 손실 압축 체험 — 이미지 품질 vs 파일 크기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="실습: 손실 압축 체험 — 이미지 품질 vs 파일 크기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1단계: 테스트 이미지 준비하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2단계: 온라인 압축 도구 사용하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3단계: 세 가지 품질로 비교하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4단계: 결론 도출하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ 자주 묻는 질문 &amp; 막혔을 때
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 이 장에서 배운 것 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🤔 스스로 점검해봐요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 다음 장 미리보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="네비게이션" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../chapter17/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Part 3 - [2권] 디지털 통신 기술 완성
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-19">Chapter 19: 혼자서도 할 수 있는 신호 압축 — 손실 압축과 무손실 압축<a class="headerlink" href="#chapter-19" title="Permanent link">&para;</a></h1>
+<h2 id="_1">🚀 이 장을 시작하기 전에<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>당신이 스마트폰으로 사진을 찍을 때마다 자동으로 저장되는 JPG 파일, 음악 스트리밍 서비스에서 다운로드하는 MP3 파일을 생각해본 적 있나요? </p>
+<p><strong>원래 데이터의 100배 이상 크기였다면, 당신의 스마트폰은 불과 1-2장의 사진만 저장할 수 있었을 거예요.</strong> </p>
+<p>지금 당신이 하루종일 수백 장의 사진을 찍을 수 있는 이유, 무료 음악 스트리밍이 버벅거리지 않는 이유는 모두 <strong>"신호 압축"</strong> 기술 덕분입니다. 이 장에서 배우는 내용을 이해하면, 당신이 매일 사용하는 기술의 핵심이 어떻게 작동하는지 알게 될 거예요!</p>
+<hr />
+<h2 id="_2">🎯 이 장의 학습 목표<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>이 장을 마치면 여러분은:
+- ✅ 음성·영상 신호를 압축해야 하는 <strong>실제 이유</strong>를 설명할 수 있습니다
+- ✅ 무손실 압축(<strong>허프만 부호</strong>)의 기본 원리를 이해할 수 있습니다<br />
+- ✅ 손실 압축(<strong>JPEG, MP3</strong>)이 인간의 감각 한계를 이용하는 방식을 파악할 수 있습니다
+- ✅ 직접 간단한 압축 코드를 작성하고 시뮬레이션할 수 있습니다</p>
+<p>⏰ <strong>예상 학습 시간</strong>: 약 2시간</p>
+<hr />
+<h2 id="_3">🔑 미리 확인해요 (선수 지식 체크)<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>아래 내용이 익숙하지 않다면, [Chapter 18: 아날로그 신호와 디지털 신호]를 먼저 복습해주세요.</p>
+<ul>
+<li><strong>샘플링(Sampling)</strong> — 아날로그 신호를 일정한 간격으로 측정하는 것</li>
+<li><strong>양자화(Quantization)</strong> — 측정된 값을 정수 단계로 변환하는 것  </li>
+<li><strong>비트(Bit)</strong> — 0 또는 1로 표현되는 정보의 최소 단위</li>
+</ul>
+<blockquote>
+<p>💡 이 세 개념이 애매하다면? 괜찮아요! 이 장을 읽다 보면 자연스럽게 연결될 거예요.</p>
+</blockquote>
+<hr />
+<h2 id="_4">📚 핵심 개념 (하나씩 차근차근)<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<h3 id="1">개념 1: 왜 압축이 필요할까? — 데이터량의 폭발<a class="headerlink" href="#1" title="Permanent link">&para;</a></h3>
+<p><strong>비유로 이해해봅시다</strong>: 당신이 하루 종일 찍은 고화질 사진 1000장을 모두 압축하지 않으면, USB 드라이브 약 100개가 필요합니다. 하지만 <strong>동일한 정보를 훨씬 작은 용량으로 표현</strong>할 수 있다면? 손가락 한두 개만으로 충분하죠.</p>
+<p><strong>정확히는</strong>:
+- 1초 동이의 고음질 음악(44.1kHz, 16비트, 스테레오) = <strong>약 172KB</strong>
+- 1초 분량의 Full HD 영상(1920×1080, 24비트 색상) = <strong>약 6MB 이상</strong>
+- 압축 없이 2시간 영화를 저장하면? <strong>약 40GB 필요</strong></p>
+<div class="mermaid">graph LR
+  A["원본 신호&lt;br/&gt;(비압축)&lt;br/&gt;40GB"] --&gt;|압축| B["압축된 신호&lt;br/&gt;MP4/MP3&lt;br/&gt;1-2GB"]
+  B --&gt;|재생| C["복원된 신호&lt;br/&gt;(들을 수 있는 품질)"]
+  style A fill:#ffcccc
+  style B fill:#ccffcc
+  style C fill:#ccccff</div>
+<blockquote>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?</p>
+<p>"압축이 왜 필요한가?"라고 누군가 물으면, <strong>"저장 공간 절약, 전송 시간 단축, 네트워크 대역폭 효율화"</strong> 이 세 가지를 말할 수 있나요?
+- 할 수 있다면 👉 다음으로 넘어가세요! 💪
+- 아직 헷갈린다면 👉 위의 비유를 한 번 더 읽어보세요. 괜찮아요!</p>
+</blockquote>
+<hr />
+<h3 id="2-lossless-compression">개념 2: 무손실 압축(Lossless Compression) — 정보 손실 없음<a class="headerlink" href="#2-lossless-compression" title="Permanent link">&para;</a></h3>
+<p><strong>쉽게 말하면</strong>: 압축했다가 풀었을 때 <strong>원본과 정확히 똑같은</strong> 데이터가 나오는 방식입니다.</p>
+<p><strong>예시</strong>: ZIP 파일로 압축한 문서를 다시 풀면 원래 문서가 그대로 나오죠? 이게 무손실 압축입니다.</p>
+<h4 id="huffman-coding">허프만 부호(Huffman Coding) — 가장 유명한 무손실 압축<a class="headerlink" href="#huffman-coding" title="Permanent link">&para;</a></h4>
+<p><strong>핵심 아이디어</strong>: 자주 나오는 데이터는 짧은 부호로, 드물게 나오는 데이터는 긴 부호로 표현하자!</p>
+<p><strong>구체적 예시</strong>:</p>
+<p>원본: <code>AAABBC</code> (6글자)
+- 일반적 부호: A=00, B=01, C=10 → <code>000000010110</code> (12비트)
+- 허프만 부호: A=0(자주 나옴), B=10(가끔), C=11(드물게) → <code>0000101011</code> (10비트)</p>
+<p><strong>압축 과정</strong> (5단계):
+1. 각 문자가 나타나는 <strong>빈도 계산</strong>: A=3번, B=2번, C=1번
+2. <strong>노드 생성</strong>: 각 문자마다 하나씩 (빈도 적힘)
+3. <strong>트리 구성</strong>: 빈도가 낮은 것부터 합쳐서 트리 만들기
+4. <strong>부호 할당</strong>: 트리의 왼쪽 가지=0, 오른쪽 가지=1
+5. <strong>인코딩</strong>: 원본을 새로운 부호로 변환</p>
+<blockquote>
+<p><strong>만약 여기서 트리가 복잡해 보인다면?</strong> 핵심만 기억하세요: <strong>자주 나올수록 짧은 부호</strong></p>
+<p>🔍 <strong>체크포인트</strong> | 무손실 압축이 뭔지 설명할 수 있나요?
+- "압축해도 원본과 100% 똑같다" 👉 정확합니다! ✅
+- "자주 나오는 데이터를 짧게 인코딩한다" 👉 허프만 부호의 핵심입니다! ✅
+- 아직 헷갈린다면 👉 위의 예시를 한 번 더 읽어보세요.</p>
+</blockquote>
+<hr />
+<h3 id="3-lossy-compression">개념 3: 손실 압축(Lossy Compression) — 인간의 감각 한계를 이용<a class="headerlink" href="#3-lossy-compression" title="Permanent link">&para;</a></h3>
+<p><strong>쉽게 말하면</strong>: 압축 과정에서 <strong>일부 정보를 의도적으로 버리는</strong> 방식입니다. 대신 용량을 극단적으로 줄일 수 있어요.</p>
+<p><strong>핵심 원리</strong>: 인간의 눈과 귀는 <strong>완벽하지 않습니다</strong>. </p>
+<ul>
+<li><strong>시각 마스킹</strong>: 밝은 부분 옆의 어두운 부분은 눈에 거의 띄지 않습니다</li>
+<li><strong>청각 마스킹</strong>: 큰 소리가 난 직후 작은 소리는 들리지 않습니다</li>
+</ul>
+<div class="mermaid">graph LR
+  A["원본 신호&lt;br/&gt;40GB"] --&gt;|손실 압축| B["압축된 신호&lt;br/&gt;1GB&lt;br/&gt;(일부 정보 삭제)"]
+  B --&gt;|재생| C["복원된 신호&lt;br/&gt;(인간이 구분 못 함)"]
+  style A fill:#ffcccc
+  style B fill:#ffffcc
+  style C fill:#ccffff</div>
+<blockquote>
+<p><strong>손실 압축은 "거짓말"인가요?</strong> 아니에요! 제거되는 정보는 인간이 <strong>어차피 구분하지 못하는 부분</strong>입니다.</p>
+<p>🔍 <strong>체크포인트</strong> | 무손실과 손실의 차이를 설명할 수 있나요?
+- "무손실은 정보 100% 보존, 손실은 일부 버린다" 👉 맞습니다! ✅
+- "손실은 인간의 감각 한계를 이용한다" 👉 정확한 이해입니다! ✅</p>
+</blockquote>
+<hr />
+<h3 id="4-jpeg-mp3">개념 4: JPEG와 MP3 — 손실 압축의 실제 사례<a class="headerlink" href="#4-jpeg-mp3" title="Permanent link">&para;</a></h3>
+<h4 id="jpeg">JPEG 이미지 압축<a class="headerlink" href="#jpeg" title="Permanent link">&para;</a></h4>
+<p><strong>과정</strong> (3단계):
+1. <strong>색상 변환</strong>: RGB(빨강, 초록, 파랑) → YCbCr(밝기, 색상 정보)<br />
+   → 인간의 눈은 색상보다 <strong>밝기 변화에 더 민감</strong>하므로, 색상 정보를 더 많이 버림</p>
+<ol>
+<li>
+<p><strong>DCT(이산코사인변환)</strong>: 이미지를 64×64 블록으로 나누어 <strong>주파수 성분으로 변환</strong><br />
+   → 높은 주파수(세부 정보)부터 버림 → 이미지가 약간 흐릿해지지만 크기는 극적으로 줄어듦</p>
+</li>
+<li>
+<p><strong>양자화(Quantization)</strong>: 주파수 값을 정수로 반올림하면서 정보 손실<br />
+   → "품질" 설정으로 조절 가능 (품질 높을수록 = 버리는 정보 적음 = 파일 크기 큼)</p>
+</li>
+</ol>
+<p><strong>결과</strong>: 원본 대비 <strong>90% 압축도 인간 눈으로는 거의 구분 못 함</strong></p>
+<h4 id="mp3">MP3 음성 압축<a class="headerlink" href="#mp3" title="Permanent link">&para;</a></h4>
+<p><strong>과정</strong> (3단계):
+1. <strong>청각 마스킹</strong>: 큰 음역 옆의 작은 음역 정보 삭제<br />
+   예) 드럼 비트(큰 소리) 다음의 작은 악기음(버려도 안 들림)</p>
+<ol>
+<li>
+<p><strong>주파수 대역 분석</strong>: 인간이 잘 못 듣는 대역(매우 높음, 매우 낮음) 버림</p>
+</li>
+<li>
+<p><strong>비트레이트 조정</strong>:</p>
+</li>
+<li>128kbps (음질 낮음, 파일 작음) → 일반 스트리밍</li>
+<li>320kbps (음질 높음, 파일 중간) → 음악 애호가</li>
+</ol>
+<p><strong>결과</strong>: 원본 대비 <strong>90% 압축, 대부분 귀로는 차이 못 느낌</strong></p>
+<blockquote>
+<p>🔍 <strong>체크포인트</strong> | JPEG와 MP3의 공통점은?
+- "모두 손실 압축이고, 인간의 감각 한계를 이용한다" 👉 정확합니다! ✅
+- JPEG와 MP3의 차이점을 설명할 수 있나요?
+  - JPEG = 이미지 + DCT와 색상 마스킹
+  - MP3 = 음성 + 청각 마스킹과 주파수 분석
+- 할 수 있다면 👉 개념 이해가 탄탄합니다! 💪</p>
+</blockquote>
+<hr />
+<h2 id="_5">🔧 직접 해봐요<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<h3 id="_6">실습: 직접 만들어보는 간단한 허프만 부호<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<p><strong>이 실습의 목표</strong>: 무손실 압축의 핵심인 허프만 부호를 직접 만들면서 <strong>"자주 나올수록 짧게"</strong> 원리를 체감해봅시다.</p>
+<p><strong>준비물</strong>: 컴퓨터 (Python이 설치되어 있으면 더 좋음, 없어도 괜찮음)</p>
+<p><strong>따라하기</strong> (천천히 한 단계씩!):</p>
+<h4 id="1_1">1단계: 데이터 빈도 세기<a class="headerlink" href="#1_1" title="Permanent link">&para;</a></h4>
+<p>원본 문자열을 준비하고, <strong>각 문자가 몇 번 나타나는지 세기</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>원본: &quot;AAABBAACCCCC&quot;
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>빈도:
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>- A: 5번
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>- B: 2번  
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>- C: 4번
+</span></code></pre></div>
+<blockquote>
+<p>✅ <strong>확인</strong>: 세 글자의 빈도를 모두 쓸 수 있나요?
+❓ <strong>헷갈린다면</strong>: 원본 문자열에서 A를 손가락으로 가리키며 하나씩 세어보세요.</p>
+</blockquote>
+<h4 id="2">2단계: 가장 빈도가 낮은 두 개를 합치기 (반복)<a class="headerlink" href="#2" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>처음: A(5), B(2), C(4)
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    ↓
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>첫 번째 합침: A(5), C(4), [B+B] = [B(2)]를 합침? 아니, B와 C를 합침!
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    ↓
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>결과: A(5), [B+C](6)
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    ↓
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>다시: [A+[B+C]] = 완성!
+</span></code></pre></div>
+<blockquote>
+<p>✅ <strong>확인</strong>: "가장 빈도가 낮은 두 개를 계속 합친다"는 규칙이 이해됐나요?
+❓ <strong>헷갈린다면</strong>: "허프만 부호 = 가장 자주 나오는 글자가 트리의 맨 위에 올라간다"고만 기억하세요!</p>
+</blockquote>
+<h4 id="3">3단계: 부호 할당하기<a class="headerlink" href="#3" title="Permanent link">&para;</a></h4>
+<p>트리의 왼쪽 가지 = 0, 오른쪽 가지 = 1로 정하기</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>결과 트리:
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>        [합계: 11]
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>       /          \
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>     A(5)       [6]
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>               /    \
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>            B(2)   C(4)
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>부호:
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>- A: 0 (왼쪽)
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>- B: 10 (오른쪽 → 왼쪽)
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>- C: 11 (오른쪽 → 오른쪽)
+</span></code></pre></div>
+<blockquote>
+<p>✅ <strong>확인</strong>: 각 글자에 0과 1의 조합이 할당되었나요?
+❓ <strong>안 되나요?</strong>: 트리를 그대로 따라가며 0(왼쪽)과 1(오른쪽)을 기록하기만 하면 됩니다!</p>
+</blockquote>
+<h4 id="4">4단계: 원본을 새 부호로 인코딩하기<a class="headerlink" href="#4" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>원본:   A  A  A  B  B  A  A  C  C  C  C  C
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>부호:   0  0  0 10 10  0  0 11 11 11 11 11
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>결과:  000 | 10 10 | 00 | 11 11 11 11 11
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>      = 00010100011111111111
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>원본 비트 수: 12 글자 × 8비트 = 96비트
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>압축된 비트 수: 20비트
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>압축률: 약 79% 감소 ✅
+</span></code></pre></div>
+<blockquote>
+<p>✅ <strong>확인</strong>: 원본과 압축된 비트 수를 계산했나요?
+❓ <strong>안 되나요?</strong>: "원본 글자 개수 × 8"만 계산하면 됩니다 (각 글자 = 8비트).</p>
+</blockquote>
+<h4 id="5">5단계: 압축 효과 확인하기<a class="headerlink" href="#5" title="Permanent link">&para;</a></h4>
+<p><strong>비교</strong>:
+- 일반 부호 (A=00, B=01, C=10): 2비트씩 → 12×2 = 24비트
+- 허프만 부호 (A=0, B=10, C=11): 평균 1.67비트 → 20비트
+- <strong>절감</strong>: 약 17% 추가 감소!</p>
+<blockquote>
+<p>✅ <strong>확인</strong>: "자주 나오는 글자(A)일수록 짧은 부호(0)"라는 원리가 보이나요?
+🎉 <strong>잘 하셨어요!</strong> 방금 여러분은 <strong>무손실 압축의 핵심 원리</strong>를 이해했습니다!</p>
+</blockquote>
+<hr />
+<h3 id="vs">실습: 손실 압축 체험 — 이미지 품질 vs 파일 크기<a class="headerlink" href="#vs" title="Permanent link">&para;</a></h3>
+<p><strong>이 실습의 목표</strong>: JPEG 압축의 본질 (품질 조절 = 정보 버리기)을 직관적으로 느껴봅시다.</p>
+<p><strong>준비물</strong>: 웹브라우저 (온라인 이미지 압축 도구 사용)</p>
+<p><strong>따라하기</strong>:</p>
+<h4 id="1_2">1단계: 테스트 이미지 준비하기<a class="headerlink" href="#1_2" title="Permanent link">&para;</a></h4>
+<p>자신의 스마트폰에서 찍은 고화질 사진 1장을 준비해주세요.</p>
+<blockquote>
+<p>✅ <strong>확인</strong>: 사진 파일 크기가 몇 MB인지 확인했나요?
+(파일 &gt; 속성 또는 오른쪽 클릭 &gt; 정보)</p>
+</blockquote>
+<h4 id="2_1">2단계: 온라인 압축 도구 사용하기<a class="headerlink" href="#2_1" title="Permanent link">&para;</a></h4>
+<p><a href="https://tinyjpg.com">tinyjpg.com</a> 또는 유사 도구에서 사진을 압축해보세요.</p>
+<blockquote>
+<p>✅ <strong>확인</strong>: "압축 품질" 슬라이더가 보이나요?</p>
+</blockquote>
+<h4 id="3_1">3단계: 세 가지 품질로 비교하기<a class="headerlink" href="#3_1" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>품질 80% (높음)</strong>: 파일 크기 ___MB / 화질 거의 변화 없음 ✓</li>
+<li><strong>품질 50% (중간)</strong>: 파일 크기 ___MB / 화질 약간 뿌옇게</li>
+<li><strong>품질 20% (낮음)</strong>: 파일 크기 ___MB / 화질 크게 저하</li>
+</ul>
+<blockquote>
+<p>✅ <strong>확인</strong>: 품질이 낮아질수록 파일 크기가 줄어드는 패턴이 보이나요?</p>
+</blockquote>
+<h4 id="4_1">4단계: 결론 도출하기<a class="headerlink" href="#4_1" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>품질 80% vs 20% 비교:
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>- 파일 크기 감소: ___ %
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>- 눈으로 보이는 화질 손실: 매우 크다 / 적당히 보인다 / 거의 없다
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>→ 결론: 완벽한 화질을 포기하고 용량을 극적으로 줄일 수 있다!
+</span></code></pre></div>
+<blockquote>
+<p>🎉 <strong>잘 하셨어요!</strong> 이것이 바로 <strong>"손실 압축"의 실제 모습</strong>입니다!</p>
+</blockquote>
+<hr />
+<h2 id="_7">❓ 자주 묻는 질문 &amp; 막혔을 때<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<details><summary>Q. 손실 압축을 쓰면 음질/화질이 나빠지는 거 아닌가요? 그럼 왜 쓰나요?</summary>
+
+좋은 질문이에요! 맞습니다, 손실 압축은 일부 정보를 버립니다. **하지만**:
+
+1. **버려지는 정보는 인간이 어차피 구분 못 하는 부분**입니다.
+   - 예: 눈으로 구분 불가능한 색상 미세함 / 귀로 안 들리는 고주파음
+
+2. **대신 얻는 게 훨씬 크다**
+   - MP3: 원본 대비 90% 줄여도 음악 스트리밍 가능 ✓
+   - JPEG: 원본 대비 95% 줄여도 SNS 사진 구분 가능 ✓
+
+3. **용도에 맞춰 선택하면 된다**
+   - 스트리밍? → 손실 압축 (MP3, H.264)
+   - 장기 저장? → 무손실 압축 (FLAC, PNG) 또는 무압축
+
+**결론**: 손실 압축은 "거짓말"이 아니라 **"스마트한 선택"**입니다!
+
+</details>
+
+<details><summary>Q. JPG와 PNG의 차이가 뭔가요? 뭘 써야 하나요?</summary>
+
+쉽게 말하면:
+
+- **JPG** = **손실** 압축 → 파일 작음 ✓ / 품질 설정 가능 ✓ / 사진 최적
+- **PNG** = **무손실** 압축 → 파일 중간 크기 / 투명도 지원 / 스크린샷·로고 최적
+
+**선택 기준**:
+- 사진? → JPG
+- 투명도 필요? → PNG
+- 정확한 색상이 중요? → PNG
+- 용량이 최우선? → JPG
+
+</details>
+
+<details><summary>Q. MP3, AAC, FLAC... 뭐가 뭐예요?</summary>
+
+**손실 압축 (작은 파일)**:
+- MP3: 가장 널리 호환됨 ✓
+- AAC: 더 나은 음질 (같은 크기 대비)
+- OGG: 개방형 표준
+
+**무손실 압축 (큰 파일)**:
+- FLAC: 음악 애호가 선호 / 음질 100% 보존
+- WAV: 원본 (압축 없음) / 매우 큼
+
+**추천**: 스트리밍 → MP3, 저장용 → FLAC
+
+</details>
+
+<details><summary>Q. 허프만 부호를 직접 코드로 짤 수 있나요?</summary>
+
+네! Python이 있다면 매우 간단합니다:
+
+<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">Counter</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="n">text</span> <span class="o">=</span> <span class="s2">&quot;AAABBAACCCCC&quot;</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="n">freq</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">(</span><span class="n">text</span><span class="p">)</span>  <span class="c1"># {&#39;A&#39;: 5, &#39;C&#39;: 4, &#39;B&#39;: 2}</span>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;A: </span><span class="si">{</span><span class="n">freq</span><span class="p">[</span><span class="s1">&#39;A&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">번&quot;</span><span class="p">)</span>
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;B: </span><span class="si">{</span><span class="n">freq</span><span class="p">[</span><span class="s1">&#39;B&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">번&quot;</span><span class="p">)</span>
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;C: </span><span class="si">{</span><span class="n">freq</span><span class="p">[</span><span class="s1">&#39;C&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">번&quot;</span><span class="p">)</span>
+</span></code></pre></div>
+
+**더 깊이 배우려면?** "Python Huffman Coding" 튜토리얼을 검색하면 완전한 구현이 많습니다. 하지만 이 장에서는 **원리 이해**가 목표이므로, 손으로 따라한 것만으로 충분합니다! 💪
+
+</details>
+
+<hr />
+<h2 id="_8">📌 이 장에서 배운 것 정리<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>🏆 <strong>오늘의 성취</strong>: 여러분은 이제 당신이 매일 사용하는 <strong>JPG, MP3, MP4의 원리를 이해하는 사람</strong>이 되었어요!</p>
+</blockquote>
+<ul>
+<li>✅ <strong>압축의 필요성</strong>: 데이터 저장/전송 용량을 획기적으로 줄이기 위함</li>
+<li>✅ <strong>무손실 압축 (허프만 부호)</strong>: "자주 나오는 것은 짧게, 드물게 나오는 것은 길게" → 정보 손실 없음</li>
+<li>✅ <strong>손실 압축 (JPEG, MP3)</strong>: 인간의 눈과 귀가 구분 못 하는 부분을 의도적으로 버림 → 극적 용량 감소</li>
+<li>✅ <strong>트레이드오프</strong>: 품질 vs 파일 크기, 용도에 맞춰 선택</li>
+</ul>
+<hr />
+<h2 id="_9">🤔 스스로 점검해봐요<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<p>아래 질문에 "예"라고 답할 수 있다면, 다음 장으로 넘어가도 좋아요!</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 무손실과 손실 압축의 차이를 설명할 수 있나요?</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 허프만 부호의 핵심 원리("자주 나올수록 짧게")를 이해했나요?</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> JPEG와 MP3가 왜 손실 압축을 쓰는지 설명할 수 있나요?</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 파일 포맷 선택 기준(JPG vs PNG, MP3 vs FLAC)을 알게 되었나요?</li>
+</ul>
+<blockquote>
+<p>💡 <strong>1-2개가 아직 어렵다면?</strong> 괜찮아요! 해당 섹션만 다시 읽어보세요.
+<strong>모두 어렵다면?</strong> Chapter 18(샘플링·양자화)을 복습한 후 돌아와주세요. 천천히 해도 괜찮습니다!</p>
+</blockquote>
+<hr />
+<h2 id="_10">🚀 다음 장 미리보기<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<p><strong>다음 장 (Chapter 20): 신호를 변환하는 마법 — 푸리에 변환과 FFT</strong></p>
+<p>당신은 이 장에서 "임의의 신호 = 여러 사인파의 합"이라는 놀라운 원리를 배웁니다.  </p>
+<p>이것이 바로:
+- 음성에서 특정 주파수만 뽑아내기 (등화기, 필터)
+- 이미지 압축에서 중요한 정보만 보존하기
+- 신호 분석 및 강화의 기초</p>
+<p>모두 가능하게 해주는 <strong>가장 강력한 신호 처리 도구</strong>입니다! </p>
+<p><strong>오늘 배운 압축의 원리</strong>가 <strong>푸리에 변환에서 어떻게 활용되는지</strong> 직접 경험하게 될 거예요. 기대해주세요! 😊</p>
+<hr />
+<p><strong>축하합니다! Chapter 19을 완료했습니다!</strong> 🎉<br />
+당신은 이제 신호 처리의 실용적 영역 — <strong>압축 기술의 전문가</strong>입니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 노용철TV | <a href='https://eduflow-greatsong.fly.dev/'>EduFlow</a>로 제작
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.indexes", "navigation.instant", "navigation.path", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+        <script src="../javascripts/mermaid-config.js"></script>
+      
+        <script src="../javascripts/scroll-progress.js"></script>
+      
+    
+  </body>
+</html>

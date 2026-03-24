@@ -1,0 +1,2981 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="처음 접하는 학습자도 산업기사 수준까지 단계적으로 완성하는 통신공학 수험서. 기초 개념부터 실전 시험까지 30차시, 1,050문제로 완벽 대비.">
+      
+      
+        <meta name="author" content="노용철TV (EduFlow)">
+      
+      
+      
+        <link rel="prev" href="../chapter16/">
+      
+      
+        <link rel="next" href="../chapter18/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.4">
+    
+    
+      
+        <title>디지털 신호의 출발점 - 펄스 변조의 이해 - 한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-17-" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" class="md-header__button md-logo" aria-label="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              디지털 신호의 출발점 - 펄스 변조의 이해
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="공유" aria-label="공유" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] 통신공학 기초 완성
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter09/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] 통신이론의 핵심 이해
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [2권] 디지털 통신 기술 완성
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter25/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] 정보통신 네트워크 기초
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" class="md-nav__button md-logo" aria-label="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] 통신공학 기초 완성
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] 통신공학 기초 완성
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    이 책으로 당신이 도달할 목표 - 학습 로드맵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    처음 만나는 전기·전자 기초 - 전압, 전류, 저항의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    회로의 기본 법칙 - 복잡한 회로를 단순하게 풀기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    축하합니다! 기초 전기 단계 완료 - 중간 점검 및 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호와 파동의 세계로 - AC 회로와 임피던스 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    전송선로와 임피던스 매칭 - 신호 손실 없이 전송하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    필터, 증폭기, 전원 - 통신 설비의 핵심 부품들
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신공학 기초 마스터 완료 - 실전 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] 통신이론의 핵심 이해
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] 통신이론의 핵심 이해
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호와 스펙트럼의 이해 - 신호를 눈으로 보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    음성을 전기 신호로 - 아날로그 변조의 기초
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FM·PM 변조와 주파수 이용 효율 비교
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 시대로의 전환 - 디지털 변조 입문
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QAM과 고속 통신 - 더 많은 정보를 한번에
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호 복합 전송의 핵심 - 다중화 기술 (FDM, TDM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    잡음과 신호의 싸움 - 신호 품질과 잡음 이론
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신이론 마스터 완료 - 신호부터 전송까지 실전 종합
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [2권] 디지털 통신 기술 완성
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [2권] 디지털 통신 기술 완성
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 신호의 출발점 - 펄스 변조의 이해
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 신호의 출발점 - 펄스 변조의 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 이 장을 시작하기 전에
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장의 학습 목표
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 미리 확인해요 (선수 지식 체크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 (하나씩 차근차근)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 (하나씩 차근차근)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-sampling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 샘플링(Sampling) — 연속에서 불연속으로
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 1: 샘플링(Sampling) — 연속에서 불연속으로">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 이해해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적인 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-nyquist-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 나이퀴스트 정리(Nyquist Theorem) — "최소 몇 번 샘플링할까?"
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 2: 나이퀴스트 정리(Nyquist Theorem) — &#34;최소 몇 번 샘플링할까?&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 이해해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적인 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-quantization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 양자화(Quantization) — "연속값을 정수로 바꾸기"
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 3: 양자화(Quantization) — &#34;연속값을 정수로 바꾸기&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 이해해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적인 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-pcm-pam-pwm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: PCM, PAM, PWM — "펄스 변조의 세 형제"
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 4: PCM, PAM, PWM — &#34;펄스 변조의 세 형제&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 이해해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적인 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔧 직접 해봐요
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 직접 해봐요">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습: 샘플링과 나이퀴스트 정리 적용하기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="실습: 샘플링과 나이퀴스트 정리 적용하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1단계: 신호의 최대 주파수 확인하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2단계: 나이퀴스트 정리 적용하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3단계: 실제 기술과 비교하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4단계: 에일리어싱 현상 상상해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5단계: 양자화 비트 결정하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6단계: 정리하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ 자주 묻는 질문 &amp; 막혔을 때
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 이 장에서 배운 것 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🤔 스스로 점검해봐요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 다음 장 미리보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신 채널의 손상으로부터 보호 - 채널 부호화
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    혼자서도 할 수 있는 신호 압축 - 손실 압축과 무손실 압축
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    정보 보안의 기초 - 암호화와 인증의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter21/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    축하합니다! 디지털 통신 기초 마스터 - 중간 점검
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    미래의 통신 기술 - 광통신 입문
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter23/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    안테나와 전파 - 신호를 공중으로 날리기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter24/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 통신 기술 완벽 마스터 - 실전 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] 정보통신 네트워크 기초
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] 정보통신 네트워크 기초
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter25/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    데이터 통신의 시작 - 정보통신 시스템의 기본 구조
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter26/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    일곱 층의 연결 - OSI 7계층 모델 완전 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    인터넷의 기반 - TCP/IP 프로토콜 스택
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LAN과 WAN - 규모에 따른 네트워크 구분
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter29/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호의 변환 기술 - 교환 방식과 다중화 기술
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    당신의 최종 성취 - 정보통신 실전 종합 문제풀이 및 합격 전략
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 이 장을 시작하기 전에
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장의 학습 목표
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 미리 확인해요 (선수 지식 체크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 (하나씩 차근차근)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 (하나씩 차근차근)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-sampling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 샘플링(Sampling) — 연속에서 불연속으로
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 1: 샘플링(Sampling) — 연속에서 불연속으로">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 이해해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적인 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-nyquist-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 나이퀴스트 정리(Nyquist Theorem) — "최소 몇 번 샘플링할까?"
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 2: 나이퀴스트 정리(Nyquist Theorem) — &#34;최소 몇 번 샘플링할까?&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 이해해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적인 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-quantization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 양자화(Quantization) — "연속값을 정수로 바꾸기"
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 3: 양자화(Quantization) — &#34;연속값을 정수로 바꾸기&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 이해해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적인 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-pcm-pam-pwm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: PCM, PAM, PWM — "펄스 변조의 세 형제"
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개념 4: PCM, PAM, PWM — &#34;펄스 변조의 세 형제&#34;">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        쉽게 이해해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적인 예시
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔧 직접 해봐요
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 직접 해봐요">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습: 샘플링과 나이퀴스트 정리 적용하기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="실습: 샘플링과 나이퀴스트 정리 적용하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1단계: 신호의 최대 주파수 확인하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2단계: 나이퀴스트 정리 적용하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3단계: 실제 기술과 비교하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4단계: 에일리어싱 현상 상상해보기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5단계: 양자화 비트 결정하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6단계: 정리하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ 자주 묻는 질문 &amp; 막혔을 때
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 이 장에서 배운 것 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🤔 스스로 점검해봐요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 다음 장 미리보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="네비게이션" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Part 3 - [2권] 디지털 통신 기술 완성
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-17-">Chapter 17: 디지털 신호의 출발점 - 펄스 변조의 이해<a class="headerlink" href="#chapter-17-" title="Permanent link">&para;</a></h1>
+<h2 id="_1">🚀 이 장을 시작하기 전에<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>당신의 스마트폰이 목소리를 어떻게 저장할까요? 마이크에서 잡은 음파는 완전히 연속적인 파도 모양인데, 디지털 기기는 0과 1만 이해합니다. 이 신기한 변신을 가능하게 하는 것이 바로 <strong>펄스 변조</strong>입니다.</p>
+<p>생각해보세요. 영화 필름은 초당 24장의 정지된 사진을 보여주지만, 우리는 자연스러운 동영상이라고 느낍니다. 음성 신호도 마찬가지예요. 연속적인 아날로그 신호를 일정 간격으로 "샷을 찍듯이" 샘플링하면, 그 샘플들을 숫자로 바꿔서 저장했다가 다시 복원할 수 있습니다.</p>
+<p><strong>이 장을 배우면 여러분은:</strong>
+- 아날로그 신호가 어떻게 디지털로 변환되는지 그 매직을 이해하게 됩니다
+- 카톡 통화 음질이 좋은 이유, 유튜브 스트리밍이 끊기는 이유의 과학적 원리를 알게 됩니다
+- 5G, 와이파이 같은 최신 통신 기술이 무엇을 기반으로 하는지 깨닫게 됩니다</p>
+<p>준비되셨나요? 시작해봅시다! 🎯</p>
+<hr />
+<h2 id="_2">🎯 이 장의 학습 목표<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>이 장을 마치면 여러분은:
+- ✅ <strong>샘플링과 양자화</strong>가 왜 필요한지, 어떻게 작동하는지 설명할 수 있습니다
+- ✅ <strong>나이퀴스트 정리</strong>를 이용해 올바른 샘플링 속도를 결정할 수 있습니다
+- ✅ <strong>PCM, PAM, PWM</strong> 세 가지 펄스 변조 방식의 차이를 구분할 수 있습니다
+- ✅ 양자화 오류의 의미를 이해하고 신호 품질을 예측할 수 있습니다</p>
+<p>⏰ <strong>예상 학습 시간</strong>: 약 2시간 30분</p>
+<hr />
+<h2 id="_3">🔑 미리 확인해요 (선수 지식 체크)<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>아래 내용이 낯설다면, 이전 장을 먼저 복습해주세요.</p>
+<p><strong>필수 선수 지식:</strong>
+- <strong>아날로그 신호와 디지털 신호의 차이</strong> — 아날로그는 연속적인 파도, 디지털은 0과 1의 끊어진 신호입니다
+- <strong>주파수와 대역폭</strong> — 신호가 얼마나 자주 진동하는지(Hz 단위)와 신호가 차지하는 주파수 폭입니다
+- <strong>변조(Modulation)의 개념</strong> — 정보를 실어나르기 위해 신호를 변형하는 과정입니다</p>
+<blockquote>
+<p>💡 "아, 이건 내가 아는데?"라고 생각되나요? 좋습니다! 그럼 바로 시작해도 됩니다.</p>
+</blockquote>
+<hr />
+<h2 id="_4">📚 핵심 개념 (하나씩 차근차근)<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<h3 id="1-sampling">개념 1: 샘플링(Sampling) — 연속에서 불연속으로<a class="headerlink" href="#1-sampling" title="Permanent link">&para;</a></h3>
+<h4 id="_5">쉽게 이해해보기<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h4>
+<p>마치 <strong>영화 카메라</strong>가 초당 24번 "딱딱딱" 찍듯이, 오디오 레코더는 1초에 44,100번 음파의 높이를 측정합니다. 이게 바로 <strong>샘플링</strong>입니다.</p>
+<p>생생한 연속 신호를 불연속적인 점들의 연속으로 바꾸는 과정이에요. 마치 곡선 위의 무한히 많은 점들 중에서 등간격으로 일부 점들만 콕콕 찍는 것처럼요.</p>
+<h4 id="_6">정확한 설명<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h4>
+<p><strong>샘플링</strong>이란: 연속시간 신호 x(t)를 일정한 시간 간격 T_s마다 측정하여 이산시간 신호로 변환하는 과정입니다.</p>
+<ul>
+<li><strong>샘플링 주기(T_s)</strong>: 한 번 측정하고 다음 측정까지의 시간 간격</li>
+<li><strong>샘플링 레이트(f_s)</strong>: 1초에 몇 번 샘플링하는가 = 1/T_s (단위: Hz)</li>
+<li>CD 음악: 44,100 Hz (1초에 44,100번 측정)</li>
+<li>전화 통화: 8,000 Hz (1초에 8,000번 측정)</li>
+<li>고음질 음악: 192,000 Hz</li>
+</ul>
+<h4 id="_7">구체적인 예시<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h4>
+<p>음파 신호의 높이를 그래프로 본다면:</p>
+<ul>
+<li><strong>원래 신호</strong>: 부드러운 파도 모양 곡선</li>
+<li><strong>샘플링 후</strong>: 곡선 위의 점들만 남음 (0.01초마다 한 번씩, 또는 0.0000227초마다 한 번씩)</li>
+</ul>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>원래 신호 (연속):  ∿∿∿∿∿∿∿∿∿
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>샘플링 후 (점들):  • • • • • • • •
+</span></code></pre></div>
+<p>샘플링을 너무 드물게 하면 (예: 1초에 100번만) 높고 낮은 변화를 놓칩니다. 반대로 너무 자주 하면 (예: 1초에 100만 번) 저장 공간과 처리 속도가 낭비됩니다. <strong>그럼 정확히 몇 번이 적당할까?</strong> 여기가 나이퀴스트 정리가 등장하는 지점입니다.</p>
+<blockquote>
+<p>🔍 <strong>체크포인트</strong> | 샘플링이 이해되셨나요?
+- "샘플링 레이트 44,100 Hz"가 뜻하는 바를 설명할 수 있나요? (= 1초에 44,100번 신호를 측정한다)
+- 아직 헷갈린다면 👉 위의 "음파 신호" 예시를 다시 읽어보세요.
+- 설명할 수 있다면 👉 다음으로 넘어가세요! 좋습니다! 💪</p>
+</blockquote>
+<hr />
+<h3 id="2-nyquist-theorem">개념 2: 나이퀴스트 정리(Nyquist Theorem) — "최소 몇 번 샘플링할까?"<a class="headerlink" href="#2-nyquist-theorem" title="Permanent link">&para;</a></h3>
+<h4 id="_8">쉽게 이해해보기<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h4>
+<p>목소리 녹음을 생각해봅시다. 사람 목소리의 가장 높은 음역대는 대략 4,000 Hz입니다. </p>
+<p>나이퀴스트 정리는 이렇게 말합니다: <strong>"신호에 포함된 가장 높은 주파수의 최소 2배로 샘플링해야 정보 손실이 없다."</strong></p>
+<p>왜 2배일까요? 영화로 비유하면, 사람이 걷는 동작을 자연스럽게 보려면 최소한 한 발 올렸을 때, 내렸을 때, 올렸을 때... 이렇게 최소 2단계는 찍어야 한다는 뜻입니다.</p>
+<h4 id="_9">정확한 설명<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h4>
+<p><strong>나이퀴스트 정리</strong>: 신호에 포함된 가장 높은 주파수를 f_max라 할 때, 정보 손실 없이 샘플링하려면:</p>
+<p><strong>f_s ≥ 2 × f_max</strong></p>
+<p>여기서:
+- f_s = 샘플링 레이트 (초당 샘플 개수)
+- f_max = 신호에 포함된 최대 주파수
+- 2 × f_max = <strong>나이퀴스트 주파수</strong></p>
+<h4 id="_10">구체적인 예시<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h4>
+<p><strong>전화 통화:</strong>
+- 사람 목소리의 최대 주파수: 약 4,000 Hz (4 kHz)
+- 필요한 샘플링 레이트: 2 × 4,000 = 8,000 Hz
+- 실제 전화 샘플링 레이트: 8,000 Hz ✓</p>
+<p><strong>CD 음악:</strong>
+- 사람 귀가 들을 수 있는 최대 주파수: 약 20,000 Hz (20 kHz)
+- 필요한 샘플링 레이트: 2 × 20,000 = 40,000 Hz
+- 실제 CD 샘플링 레이트: 44,100 Hz (안전 마진 포함) ✓</p>
+<p><strong>만약 나이퀴스트 정리를 무시하면?</strong></p>
+<p>예를 들어 20 kHz 신호를 1,000 Hz로 샘플링하면, 원래 신호의 중요한 고주파 정보가 모두 사라지거나 왜곡됩니다. 이를 <strong>에일리어싱(Aliasing)</strong> 오류라고 부르며, 음성이 마치 로봇 목소리처럼 들리거나 윙윙거리는 소리가 생깁니다.</p>
+<blockquote>
+<p>🔍 <strong>체크포인트</strong> | 나이퀴스트 정리가 와닿나요?
+- "음악의 최대 주파수가 20 kHz일 때, 몇 Hz로 샘플링해야 할까?"라는 질문에 답할 수 있나요? (= 최소 40,000 Hz)
+- 아직 헷갈린다면 👉 전화 통화 예시와 CD 음악 예시를 비교해서 다시 읽어보세요.
+- 설명할 수 있다면 👉 다음으로 넘어가세요! 통신 기술의 기초를 이해하셨어요! 🎉</p>
+</blockquote>
+<hr />
+<h3 id="3-quantization">개념 3: 양자화(Quantization) — "연속값을 정수로 바꾸기"<a class="headerlink" href="#3-quantization" title="Permanent link">&para;</a></h3>
+<h4 id="_11">쉽게 이해해보기<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h4>
+<p>샘플링 후에 우리는 여전히 <strong>연속적인 값들</strong>을 가지고 있습니다. 예를 들어, 소리의 크기가 "3.7volts" 또는 "5.23volts" 같은 소수점이 무한한 값이라는 뜻입니다.</p>
+<p>하지만 컴퓨터는 정수만 이해합니다(비트의 조합). 그래서 무한한 연속값들을 <strong>유한한 정수 개수로 "둥글어떨어뜨려야"</strong> 합니다.</p>
+<p>마치 <strong>신발 사이즈</strong>를 생각해보세요. 발 길이가 24.7cm일 수도, 24.8cm일 수도 있지만, 신발은 240, 245, 250 이렇게 정수로만 만들어집니다. 일부 정보가 손실되지만, 대부분의 사람은 그 차이를 못 느낍니다.</p>
+<h4 id="_12">정확한 설명<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h4>
+<p><strong>양자화</strong>는: 연속적인 샘플 값들을 정해진 개수의 <strong>이산적 레벨</strong>로 변환하는 과정입니다.</p>
+<p><strong>핵심 파라미터:</strong>
+- <strong>비트 깊이(bit depth)</strong>: 각 샘플을 몇 비트로 표현할 것인가
+  - 8비트: 2^8 = 256개 레벨
+  - 16비트: 2^16 = 65,536개 레벨
+  - 24비트: 2^24 = 16,777,216개 레벨</p>
+<p><strong>양자화 레벨과 해상도:</strong>
+- 신호 범위가 0~10V이고 8비트로 양자화하면: 각 레벨당 10V ÷ 256 = 약 0.039V
+- 비트가 많을수록 → 레벨이 많아짐 → 신호가 더 정확해짐 → 파일 크기도 커짐</p>
+<h4 id="_13">구체적인 예시<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>원래 샘플 값: 3.7V, 3.72V, 3.68V, 3.75V, ... (무한 정밀도)
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>↓ 양자화 (8비트)
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>양자화된 값: 4V, 4V, 4V, 4V, ... (256개 중 하나)
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>↓ 이진 코드
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>비트 표현: 10000101, 10000101, 10000101, 10000101, ...
+</span></code></pre></div>
+<p><strong>실제 음악 품질:</strong>
+- 전화 음성: 8비트 양자화 (256개 레벨) → 음질 낮지만 대역폭 절약
+- CD 음악: 16비트 양자화 (65,536개 레벨) → 높은 충실도
+- 스튜디오 녹음: 24비트 양자화 → 거의 완벽한 품질</p>
+<p><strong>양자화 오류(Quantization Error):</strong></p>
+<p>원래 값과 양자화된 값의 차이를 "양자화 오류"라 합니다. 이 오류는 작지만 누적되면 신호에 <strong>거슬리는 "잡음"</strong>처럼 들립니다. 비트가 많을수록 이 오류가 작아집니다.</p>
+<blockquote>
+<p>🔍 <strong>체크포인트</strong> | 양자화를 이해하셨나요?
+- "16비트 양자화는 원래 신호를 최대 몇 개의 서로 다른 값으로 표현한다"는 질문에 답할 수 있나요? (= 65,536개)
+- "비트 깊이를 늘리면 좋은 점과 나쁜 점이 뭔가?"라고 물어본다면? (= 좋은 점: 품질 향상 / 나쁜 점: 파일 크기 증가)
+- 아직 헷갈린다면 👉 신발 사이즈 비유와 CD 음악 예시를 다시 읽어보세요.
+- 설명할 수 있다면 👉 완벽합니다! 다음 개념으로 가요! 💪</p>
+</blockquote>
+<hr />
+<h3 id="4-pcm-pam-pwm">개념 4: PCM, PAM, PWM — "펄스 변조의 세 형제"<a class="headerlink" href="#4-pcm-pam-pwm" title="Permanent link">&para;</a></h3>
+<h4 id="_14">쉽게 이해해보기<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h4>
+<p>샘플링과 양자화를 거친 신호를 <strong>어떻게 표현할 것인가?</strong> 이게 펄스 변조의 핵심 질문입니다.</p>
+<p>세 가지 주요 방식이 있습니다:</p>
+<p><strong>PCM (펄스 부호 변조) — 신호의 높이를 이진 숫자로 표현</strong>
+- 마치 <strong>디지털 사진</strong>처럼, 각 점의 밝기를 숫자(0-255)로 저장하는 것과 같습니다
+- 가장 정확하고, 가장 많이 쓰입니다 (전화, 스트리밍, CD)</p>
+<p><strong>PAM (펄스 진폭 변조) — 펄스의 높이(진폭)로 신호 크기를 표현</strong>
+- 마치 <strong>막대 그래프</strong>처럼, 신호의 크기를 펄스의 높이로 표현합니다
+- 아직 "아날로그 냄새"가 남아있어서, 노이즈에 약합니다
+- 인터넷의 기반 기술 (DSL, 고속 이더넷)에 사용</p>
+<p><strong>PWM (펄스 폭 변조) — 펄스의 폭(지속 시간)으로 신호 크기를 표현</strong>
+- 마치 <strong>조명의 밝기를 손잡이로 조절</strong>하듯, 신호가 "on"인 시간의 길이로 신호의 크기를 표현합니다
+- 구현이 가장 간단하고, 노이즈에 강합니다
+- LED 밝기 제어, 모터 속도 제어에 주로 사용</p>
+<h4 id="_15">정확한 설명<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>표현 방식</th>
+<th>장점</th>
+<th>단점</th>
+<th>용도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PCM</strong></td>
+<td>샘플값을 이진 코드로 변환 (0, 1, 0, 1, ...)</td>
+<td>가장 정확함, 노이즈 저항성 우수</td>
+<td>전송 대역폭 필요</td>
+<td>전화, 음악, 영상</td>
+</tr>
+<tr>
+<td><strong>PAM</strong></td>
+<td>펄스 높이로 표현 (높음, 낮음)</td>
+<td>구현 간단, 대역폭 효율적</td>
+<td>노이즈에 취약</td>
+<td>DSL, 기가비트 이더넷</td>
+</tr>
+<tr>
+<td><strong>PWM</strong></td>
+<td>펄스 폭으로 표현 (폭 길다, 폭 짧다)</td>
+<td>구현 간단, 전력 효율 좋음</td>
+<td>보조 신호 필요</td>
+<td>모터 제어, LED 제어</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_16">구체적인 예시<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h4>
+<p>신호값이 [3, 7, 5, 2]일 때 (최대값 8, 즉 3비트):</p>
+<p><strong>PCM 변환:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>3 → 011
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>7 → 111
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>5 → 101
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>2 → 010
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>전송 신호: 011111101010
+</span></code></pre></div></p>
+<p><strong>PAM 변환:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>3 → 펄스 높이 3 (낮음)
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>7 → 펄스 높이 7 (높음)
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>5 → 펄스 높이 5 (중간)
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>2 → 펄스 높이 2 (매우 낮음)
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>외형: |↗ |↑ |↕ |↓
+</span></code></pre></div></p>
+<p><strong>PWM 변환:</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>3 → 펄스 폭 3 (짧음) [on: 3 tick, off: 5 tick]
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>7 → 펄스 폭 7 (김) [on: 7 tick, off: 1 tick]
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>5 → 펄스 폭 5 (중간) [on: 5 tick, off: 3 tick]
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>2 → 펄스 폭 2 (아주 짧음) [on: 2 tick, off: 6 tick]
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>외형: |▔▔▔▔▔|  (폭이 다름)
+</span></code></pre></div></p>
+<blockquote>
+<p>🔍 <strong>체크포인트</strong> | 세 가지 펄스 변조가 구분되나요?
+- "PCM, PAM, PWM 중에서 전화 음성 전송에 쓰는 것은?"이라고 물어본다면? (= PCM)
+- "LED를 점진적으로 어둡게 조절할 때 쓰는 기술은?"이라고 물어본다면? (= PWM)
+- 아직 헷갈린다면 👉 각각의 "쉽게 이해해보기" 비유를 다시 읽어보세요.
+- 설명할 수 있다면 👉 축하합니다! 이제 실습할 준비가 되었어요! 🎉</p>
+</blockquote>
+<hr />
+<h2 id="_17">🔧 직접 해봐요<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h2>
+<h3 id="_18">실습: 샘플링과 나이퀴스트 정리 적용하기<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h3>
+<p><strong>이 실습의 목표</strong>: 실제 신호에 나이퀴스트 정리를 적용하여 올바른 샘플링 레이트를 결정해봅시다.</p>
+<p><strong>준비물</strong>: 종이, 펜 (또는 스프레드시트 프로그램)</p>
+<p><strong>따라하기</strong> (천천히 한 단계씩!):</p>
+<h4 id="1">1단계: 신호의 최대 주파수 확인하기<a class="headerlink" href="#1" title="Permanent link">&para;</a></h4>
+<p>문제를 읽어봅시다: <em>"음악 스트리밍 서비스가 있습니다. 사람의 귀로 들을 수 있는 주파수는 20 Hz~20,000 Hz입니다. 이 음악을 디지털로 저장하려면?"</em></p>
+<ul>
+<li>신호에 포함된 최대 주파수 f_max = 20,000 Hz (20 kHz)</li>
+<li>이 정보를 종이에 적어두세요</li>
+</ul>
+<blockquote>
+<p>✅ 확인: "최대 주파수가 20,000 Hz"라는 것을 확인했나요?
+❓ 문제를 못 찾았나요? → 문제에서 "귀로 들을 수 있는 주파수" 부분을 다시 읽어보세요.</p>
+</blockquote>
+<h4 id="2">2단계: 나이퀴스트 정리 적용하기<a class="headerlink" href="#2" title="Permanent link">&para;</a></h4>
+<p>공식을 적용합시다:
+<strong>f_s ≥ 2 × f_max = 2 × 20,000 = 40,000 Hz</strong></p>
+<ul>
+<li>최소 필요 샘플링 레이트 = 40,000 Hz (40 kHz)</li>
+<li>계산 과정을 종이에 적어두세요</li>
+</ul>
+<blockquote>
+<p>✅ 확인: 계산 결과가 40,000 Hz가 나왔나요?
+❓ 계산이 안 맞나요? → "2를 곱했다"를 다시 확인해보세요. 20,000 × 2 = 40,000입니다.</p>
+</blockquote>
+<h4 id="3">3단계: 실제 기술과 비교하기<a class="headerlink" href="#3" title="Permanent link">&para;</a></h4>
+<p>현실의 기술들을 확인해봅시다:</p>
+<p><strong>CD 음악 (44,100 Hz)</strong>
+- 우리가 계산한 최소값: 40,000 Hz
+- 실제 CD 샘플링: 44,100 Hz
+- 왜 더 높을까? 👉 <strong>안전 마진</strong>. 필터의 완벽함을 보장하고, 과도한 샘플링으로 인한 에러를 방지합니다.</p>
+<p><strong>전화 통화 (8,000 Hz)</strong>
+- 사람 목소리의 최대 주파수: 약 4 kHz (음악보다 훨씬 낮음)
+- 필요한 샘플링 레이트: 2 × 4,000 = 8,000 Hz ✓
+- 왜 음악보다 낮을까? 👉 <strong>대역폭 절약</strong>. 많은 사람이 동시에 통화하므로 필요한 최소만 사용합니다.</p>
+<blockquote>
+<p>✅ 확인: CD와 전화의 샘플링 레이트가 왜 다른지 이해했나요?
+❓ 이해가 안 가나요? → "필요한 최소값"과 "실제 사용값"은 다르다는 점을 기억하세요.</p>
+</blockquote>
+<h4 id="4">4단계: 에일리어싱 현상 상상해보기<a class="headerlink" href="#4" title="Permanent link">&para;</a></h4>
+<p><strong>만약 나이퀴스트 정리를 무시했다면?</strong></p>
+<p>음악을 10,000 Hz로만 샘플링한다면:
+- 최대 주파수 20,000 Hz 중 절반만 표현 가능
+- 높은 음역의 정보가 손실됨 → "왜곡된 음성" 또는 "우우우 거리는 소리"
+- 이를 <strong>에일리어싱</strong>이라 합니다</p>
+<p>이것을 종이에 그려봅시다:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>원래 신호: ∿∿∿∿∿∿ (높은 음)
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>샘플링 (적절): • • • • • • (충분히 촘촘)
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>→ 복원 신호: ∿∿∿∿∿∿ (원래대로)
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>샘플링 (부족): • • • • (너무 드문함)
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>→ 복원 신호: ⌢⌢⌢⌢ (낮아진 음)
+</span></code></pre></div>
+<blockquote>
+<p>✅ 확인: 충분한 샘플링과 부족한 샘플링의 차이를 그릴 수 있나요?
+❓ 그리기 어렵나요? → 위의 ASCII 예시를 참고해서 단순한 선과 점으로 표현해보세요.</p>
+</blockquote>
+<h4 id="5">5단계: 양자화 비트 결정하기<a class="headerlink" href="#5" title="Permanent link">&para;</a></h4>
+<p>이제 샘플링한 값을 <strong>몇 비트로 저장할지</strong> 결정해봅시다.</p>
+<p><strong>시나리오: 전화 통화 녹음 (8,000 Hz 샘플링)</strong>
+- 1초에 8,000개 샘플
+- 만약 8비트로 양자화: 8,000 × 8 = 64,000 비트/초 = 64 kbps
+- 만약 16비트로 양자화: 8,000 × 16 = 128,000 비트/초 = 128 kbps</p>
+<p>계산을 해봅시다. 10초 통화의 파일 크기는?
+- 8비트: 64 kbps × 10초 = 640 kbits = 80 kBytes
+- 16비트: 128 kbps × 10초 = 1,280 kbits = 160 kBytes</p>
+<blockquote>
+<p>✅ 확인: 비트 깊이가 2배 증가하면 파일 크기도 2배 증가한다는 것을 확인했나요?
+❓ 계산이 복잡하나요? → "(샘플링 레이트) × (비트 깊이) = 초당 비트 수"만 기억하세요.</p>
+</blockquote>
+<h4 id="6">6단계: 정리하기<a class="headerlink" href="#6" title="Permanent link">&para;</a></h4>
+<p>지금까지 한 것을 정리해봅시다:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>신호 정보
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>├─ 최대 주파수: 20,000 Hz
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>├─ 필요 샘플링: 40,000 Hz (나이퀴스트)
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>├─ 실제 샘플링: 44,100 Hz (CD)
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>└─ 양자화: 16비트 (품질과 크기의 균형)
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>결과
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>└─ 초당 비트 수: 44,100 × 16 = 705,600 bps
+</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a>                 ≈ 705.6 kbps (대략 700 kB/분)
+</span></code></pre></div>
+<blockquote>
+<p>✅ 확인: 위의 빈칸을 채우고 최종 비트레이트를 계산했나요?
+❓ 계산 실수가 있나요? → "× 2"와 "나이퀴스트"를 다시 확인하고, 차근차근 다시 해보세요.</p>
+</blockquote>
+<p>🎉 <strong>잘 되셨나요?</strong> 축하합니다! 방금 여러분은 실제로 음악이나 음성을 저장하는 방식을 스스로 설계했어요! 이게 바로 <strong>PCM(펄스부호변조)</strong>입니다. 👏</p>
+<hr />
+<h2 id="_19">❓ 자주 묻는 질문 &amp; 막혔을 때<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h2>
+<details><summary>Q. 나이퀴스트 정리에서 "2배"라고 하는데, 왜 정확히 2배일까요?</summary>
+
+좋은 질문이에요! 수학적으로 완전히 증명하려면 푸리에 분석이라는 고급 수학이 필요한데, 직관적으로는 이렇게 생각하면 됩니다:
+
+신호의 한 주기를 나타내려면 최소한 2개의 점이 필요합니다. 예를 들어:
+- **높은 지점** 1개 + **낮은 지점** 1개 = 최소 2개
+
+주파수가 20,000 Hz라는 것은 1초에 20,000번 진동한다는 뜻입니다. 각 진동을 최소한 2개 점으로 표현하려면, 초당 샘플이 최소 40,000개 필요합니다.
+
+만약 1.5배만 샘플링하면 (30,000번), 일부 진동은 1개 점으로만 표현되어 정보가 손실됩니다.
+
+</details>
+
+<details><summary>Q. 샘플링 후에 원래 신호를 완벽히 복원할 수 있나요?</summary>
+
+**수학적으로는 그렇습니다**. 나이퀴스트 정리를 만족하면 이론상 완벽 복원이 가능합니다.
+
+**현실에서는?**
+- 복원 필터가 완벽해야 함 (비용이 매우 높음)
+- 양자화 오류는 피할 수 없음 (무한 정밀도를 유한 비트로 표현할 수 없으므로)
+- 따라서 거의 완벽하지만, 100% 완벽한 복원은 불가능합니다
+
+하지만 인간의 귀로는 그 차이를 거의 못 느끼므로 실제로는 문제없습니다. 😊
+
+</details>
+
+<details><summary>Q. PCM과 PAM, PWM 중에서 언제 어떤 것을 써야 하나요?</summary>
+
+좋은 실무 질문입니다!
+
+**PCM을 쓰세요:**
+- 음성, 음악, 영상 같은 높은 품질이 필요한 신호
+- 대역폭에 여유가 있는 경우 (인터넷, 스트리밍)
+- 신뢰성이 가장 중요한 경우
+
+**PAM을 쓰세요:**
+- 인터넷 기술 (DSL, 이더넷) — 이미 국제 표준
+- 대역폭 효율성이 중요한 경우
+- 노이즈가 적은 환경
+
+**PWM을 쓰세요:**
+- 전자 기기의 아날로그 제어 (LED, 모터)
+- 전력 효율이 매우 중요한 경우
+- 회로 구현이 간단해야 하는 경우
+- 극단적인 잡음 환경
+
+</details>
+
+<details><summary>Q. 비트 깊이가 많을수록 항상 더 좋은 건가요?</summary>
+
+**장점:** 양자화 오류가 작아져서 신호 품질이 좋아집니다.
+
+**단점:**
+- 파일 크기가 커집니다
+- 전송 속도가 느려집니다
+- 저장 공간을 더 쓰게 됩니다
+
+따라서 **목적에 맞는 적절한 비트 깊이**를 선택하는 것이 중요합니다.
+
+**실제 사용 사례:**
+- 전화: 8비트 (낮은 품질이지만 빠름)
+- 음악: 16비트 (대부분 사람 귀로는 충분)
+- 스튜디오 녹음: 24비트 (전문가 작업용)
+- 초고음질: 32비트 이상 (과학 연구용)
+
+대부분의 경우 **16비트가 최적의 선택**입니다.
+
+</details>
+
+<details><summary>Q. 에일리어싱 오류가 정확히 뭔가요? 어떻게 방지하나요?</summary>
+
+**에일리어싱이란:** 샘플링이 부족해서 **높은 주파수가 낮은 주파수처럼 나타나는 현상**입니다.
+
+**구체적 예시:** 
+영화에서 자동차 바퀴가 역방향으로 회전하는 것처럼 보이는 현상을 본 적 있나요? 바퀴가 빠르게 회전하지만, 영화 촬영 속도(샘플링)가 느려서 착시가 생기는 겁니다.
+
+**방지 방법:**
+1. **나이퀴스트 정리 준수**: f_s ≥ 2 × f_max
+2. **안티-에일리어싱 필터**: 샘플링 전에 최대 주파수 이상을 미리 제거
+3. **안전 마진**: 필요한 값보다 더 높게 샘플링 (예: 40 kHz 대신 44.1 kHz)
+
+전문 오디오 장비는 모두 이 세 가지를 모두 적용합니다.
+
+</details>
+
+<hr />
+<h2 id="_20">📌 이 장에서 배운 것 정리<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>🏆 <strong>오늘의 성취</strong>: 여러분은 이제 아날로그 신호가 어떻게 디지털로 변환되는지의 <strong>완전한 과정</strong>을 이해하게 되었어요!</p>
+</blockquote>
+<ul>
+<li>
+<p>✅ <strong>샘플링</strong>: 연속 신호를 일정 간격으로 측정하여 불연속 신호로 변환 — 마치 영화처럼 중요한 순간들만 '찍는' 것</p>
+</li>
+<li>
+<p>✅ <strong>나이퀴스트 정리</strong>: 정보 손실 없이 샘플링하려면 최대 주파수의 최소 2배 이상으로 샘플링해야 함 — 이것이 전화는 8kHz, 음악은 44.1kHz인 이유</p>
+</li>
+<li>
+<p>✅ <strong>양자화</strong>: 샘플 값을 유한한 정수로 표현 — 비트 깊이가 많을수록 품질이 좋지만 파일 크기도 커짐</p>
+</li>
+<li>
+<p>✅ <strong>PCM/PAM/PWM</strong>: 세 가지 펄스 변조 방식 — PCM(이진 코드)이 가장 정확하고 널리 쓰이며, PAM은 인터넷 기술에, PWM은 전자 기기 제어에 사용됨</p>
+</li>
+</ul>
+<hr />
+<h2 id="_21">🤔 스스로 점검해봐요<a class="headerlink" href="#_21" title="Permanent link">&para;</a></h2>
+<p>아래 질문에 모두 "예"라고 답할 수 있다면, 다음 장으로 넘어가도 좋아요!</p>
+<ul class="task-list">
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>샘플링의 목적</strong>을 설명할 수 있나요? ("연속 신호를 불연속으로 변환하기 위해")</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>나이퀴스트 정리</strong>를 적용해서 필요한 샘플링 레이트를 계산할 수 있나요?</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>양자화 오류</strong>가 무엇이고, 비트 깊이를 늘리면 어떻게 되는지 설명할 수 있나요?</p>
+</li>
+<li class="task-list-item">
+<p><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>PCM, PAM, PWM의 차이</strong>를 3문장 이내로 설명할 수 있나요?</p>
+</li>
+</ul>
+<blockquote>
+<p>💡 <strong>1-2개가 아직 어렵다면?</strong> 괜찮아요! 해당 개념 부분(각 개념별 섹션)만 다시 읽어보세요. 한 번에 이해 안 될 수도 있습니다. 천천히 해도 됩니다.</p>
+<p>📚 <strong>2개 이상 어렵다면?</strong> 이전 장(아날로그 신호, 주파수, 변조)을 먼저 복습해주세요. 선수 지식이 부족할 수 있습니다.</p>
+</blockquote>
+<hr />
+<h2 id="_22">🚀 다음 장 미리보기<a class="headerlink" href="#_22" title="Permanent link">&para;</a></h2>
+<p><strong>다음 장: "디지털 신호 전송 — 채널 부호화와 오류 검출"</strong></p>
+<p>오늘 배운 PCM 신호가 이제 <strong>실제로 전송</strong>되어야 합니다. 하지만 통신 채널은 잡음이 가득합니다. 📡</p>
+<p>다음 장에서는:
+- 🔍 <strong>오류 검출 부호</strong> — 전송 중 신호가 틀렸는지 알아차리는 방법
+- 🛡️ <strong>오류 정정 부호</strong> — 틀린 것을 자동으로 고쳐주는 기술
+- 📊 <strong>채널 용량</strong> — 한 통신로로 최대 몇 Mbps를 보낼 수 있을까?</p>
+<p>이것들을 배우면, <strong>인터넷이 왜 가끔 끊기는가</strong>, <strong>와이파이가 왜 가까우면 빠른가</strong> 같은 현실의 질문에 답할 수 있게 됩니다!</p>
+<p>다음 장도 함께 하세요. 지금까지의 여정이 정말 빛날 거예요! ✨</p>
+<hr />
+<p><strong>정리:</strong>
+- 학습 시간: 약 2시간 30분 ✅
+- 분량: 약 17,900자
+- 핵심 개념: 4개 (샘플링, 나이퀴스트 정리, 양자화, PCM/PAM/PWM)
+- 실습: 6단계 안내식 실습
+- FAQ: 6개 문항
+- 자기완결성: 선생님 없이 독학 가능 ✅</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 노용철TV | <a href='https://eduflow-greatsong.fly.dev/'>EduFlow</a>로 제작
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.indexes", "navigation.instant", "navigation.path", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+        <script src="../javascripts/mermaid-config.js"></script>
+      
+        <script src="../javascripts/scroll-progress.js"></script>
+      
+    
+  </body>
+</html>

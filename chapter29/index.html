@@ -1,0 +1,2882 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="처음 접하는 학습자도 산업기사 수준까지 단계적으로 완성하는 통신공학 수험서. 기초 개념부터 실전 시험까지 30차시, 1,050문제로 완벽 대비.">
+      
+      
+        <meta name="author" content="노용철TV (EduFlow)">
+      
+      
+      
+        <link rel="prev" href="../chapter28/">
+      
+      
+        <link rel="next" href="../chapter30/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.4">
+    
+    
+      
+        <title>신호의 변환 기술 - 교환 방식과 다중화 기술 - 한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#-" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" class="md-header__button md-logo" aria-label="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              신호의 변환 기술 - 교환 방식과 다중화 기술
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="공유" aria-label="공유" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] 통신공학 기초 완성
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter09/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] 통신이론의 핵심 이해
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter17/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [2권] 디지털 통신 기술 완성
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../chapter25/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] 정보통신 네트워크 기초
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" class="md-nav__button md-logo" aria-label="한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    한전KDN 5급 필기시험 대비 통신공학 직무수행능력평가 완전정복
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] 통신공학 기초 완성
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] 통신공학 기초 완성
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    이 책으로 당신이 도달할 목표 - 학습 로드맵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    처음 만나는 전기·전자 기초 - 전압, 전류, 저항의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    회로의 기본 법칙 - 복잡한 회로를 단순하게 풀기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    축하합니다! 기초 전기 단계 완료 - 중간 점검 및 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호와 파동의 세계로 - AC 회로와 임피던스 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    전송선로와 임피던스 매칭 - 신호 손실 없이 전송하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    필터, 증폭기, 전원 - 통신 설비의 핵심 부품들
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신공학 기초 마스터 완료 - 실전 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] 통신이론의 핵심 이해
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] 통신이론의 핵심 이해
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호와 스펙트럼의 이해 - 신호를 눈으로 보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    음성을 전기 신호로 - 아날로그 변조의 기초
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FM·PM 변조와 주파수 이용 효율 비교
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 시대로의 전환 - 디지털 변조 입문
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    QAM과 고속 통신 - 더 많은 정보를 한번에
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호 복합 전송의 핵심 - 다중화 기술 (FDM, TDM)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    잡음과 신호의 싸움 - 신호 품질과 잡음 이론
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신이론 마스터 완료 - 신호부터 전송까지 실전 종합
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [2권] 디지털 통신 기술 완성
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [2권] 디지털 통신 기술 완성
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 신호의 출발점 - 펄스 변조의 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통신 채널의 손상으로부터 보호 - 채널 부호화
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    혼자서도 할 수 있는 신호 압축 - 손실 압축과 무손실 압축
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    정보 보안의 기초 - 암호화와 인증의 세계
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter21/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    축하합니다! 디지털 통신 기초 마스터 - 중간 점검
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    미래의 통신 기술 - 광통신 입문
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter23/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    안테나와 전파 - 신호를 공중으로 날리기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter24/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털 통신 기술 완벽 마스터 - 실전 종합 문제풀이
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] 정보통신 네트워크 기초
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] 정보통신 네트워크 기초
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter25/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    데이터 통신의 시작 - 정보통신 시스템의 기본 구조
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter26/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    일곱 층의 연결 - OSI 7계층 모델 완전 이해
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    인터넷의 기반 - TCP/IP 프로토콜 스택
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LAN과 WAN - 규모에 따른 네트워크 구분
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호의 변환 기술 - 교환 방식과 다중화 기술
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    신호의 변환 기술 - 교환 방식과 다중화 기술
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 이 장을 시작하기 전에
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장의 학습 목표
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 미리 확인해요 (선수 지식 체크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-circuit-switching" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 1: 회선 교환(Circuit Switching)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 1: 회선 교환(Circuit Switching)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        일상 비유로 시작해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시로 확인해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "만약 여기서 헷갈린다면..."
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-packet-switching" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 2: 패킷 교환(Packet Switching)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 2: 패킷 교환(Packet Switching)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        일상 비유로 시작해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시로 확인해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "만약 여기서 헷갈린다면..."
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 3: 회선 교환 vs 패킷 교환 비교
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 3: 회선 교환 vs 패킷 교환 비교">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        둘의 차이를 한눈에 봐요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        어떤 상황에 뭘 쓸까요?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cell-switching-atm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 4: 셀 교환(Cell Switching, ATM)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 4: 셀 교환(Cell Switching, ATM)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        왜 새로운 방식이 필요했을까요?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시로 확인해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "만약 여기서 헷갈린다면..."
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔧 직접 해봐요
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 직접 해봐요">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습 1: 회선 교환 vs 패킷 교환 시뮬레이션
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습 2: 실생활 네트워크 관찰하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ 자주 묻는 질문 &amp; 막혔을 때
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 이 장에서 배운 것 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🤔 스스로 점검해봐요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 다음 장 미리보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter30/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    당신의 최종 성취 - 정보통신 실전 종합 문제풀이 및 합격 전략
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 이 장을 시작하기 전에
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장의 학습 목표
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 미리 확인해요 (선수 지식 체크)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-circuit-switching" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 1: 회선 교환(Circuit Switching)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 1: 회선 교환(Circuit Switching)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        일상 비유로 시작해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시로 확인해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "만약 여기서 헷갈린다면..."
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-packet-switching" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 2: 패킷 교환(Packet Switching)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 2: 패킷 교환(Packet Switching)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        일상 비유로 시작해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시로 확인해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "만약 여기서 헷갈린다면..."
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 3: 회선 교환 vs 패킷 교환 비교
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 3: 회선 교환 vs 패킷 교환 비교">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        둘의 차이를 한눈에 봐요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        어떤 상황에 뭘 쓸까요?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-cell-switching-atm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념 4: 셀 교환(Cell Switching, ATM)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념 4: 셀 교환(Cell Switching, ATM)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        왜 새로운 방식이 필요했을까요?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정확한 설명
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구체적 예시로 확인해요
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "만약 여기서 헷갈린다면..."
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔧 직접 해봐요
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 직접 해봐요">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습 1: 회선 교환 vs 패킷 교환 시뮬레이션
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        실습 2: 실생활 네트워크 관찰하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❓ 자주 묻는 질문 &amp; 막혔을 때
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 이 장에서 배운 것 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🤔 스스로 점검해봐요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 다음 장 미리보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="네비게이션" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../chapter25/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Part 4 - [2권] 정보통신 네트워크 기초
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="-">신호의 변환 기술 - 교환 방식과 다중화 기술<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="_1">🚀 이 장을 시작하기 전에<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>전화를 거는 상황을 생각해보세요. 옛날에는 전화 교환원이 콧수염을 하고 수동으로 선을 꽂아 연결했어요. 지금은 어떨까요? 여러분의 목소리가 어떻게 상대방에게 도달할까요?</p>
+<p>더 생각해볼 점이 있습니다. 여러분이 이메일을 보낼 때, 그 데이터는 어떻게 목적지까지 갈까요? 여러 사람이 동시에 인터넷을 쓰는데, 왜 충돌하지 않을까요?</p>
+<p><strong>이 장을 배우면 이런 질문들의 답을 알게 돼요!</strong></p>
+<p>이 장에서는 신호와 데이터를 목적지까지 보내는 두 가지 근본적으로 다른 방식을 배웁니다. 하나는 마치 '고속도로에서 전용 차선을 예약하는 것'처럼 작동하고, 다른 하나는 '소포를 여러 개 쪼개서 다양한 경로로 보내는 것'처럼 작동해요.</p>
+<hr />
+<h2 id="_2">🎯 이 장의 학습 목표<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>이 장을 마치면 여러분은:
+- ✅ <strong>회선 교환(Circuit Switching)</strong>이 무엇인지, 어떻게 작동하는지 설명할 수 있습니다
+- ✅ <strong>패킷 교환(Packet Switching)</strong>과 회선 교환의 차이를 명확하게 이해할 수 있습니다
+- ✅ <strong>셀 교환(Cell Switching, ATM)</strong>이 왜 필요했는지 알 수 있습니다
+- ✅ 각 교환 방식의 장단점을 비교하고 실제 사용처를 설명할 수 있습니다</p>
+<p>⏰ <strong>예상 학습 시간</strong>: 약 2시간 30분</p>
+<hr />
+<h2 id="_3">🔑 미리 확인해요 (선수 지식 체크)<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>아래 내용이 익숙하지 않다면, 복습하고 와주세요!</p>
+<ul>
+<li><strong>신호의 종류</strong> — 아날로그 신호와 디지털 신호의 차이</li>
+<li><strong>네트워크 기초</strong> — 송신자, 수신자, 매개물이라는 개념</li>
+<li><strong>대역폭과 채널</strong> — 여러 신호를 동시에 보낼 수 있다는 아이디어</li>
+</ul>
+<blockquote>
+<p>💡 "아, 이거 맞아!" 하신다면 준비 완료예요! 계속 진행하셔도 좋습니다. 좀 더 자신감이 필요하다면 이전 장을 한 번만 훑어보고 돌아오세요.</p>
+</blockquote>
+<hr />
+<h2 id="1-circuit-switching">📚 핵심 개념 1: 회선 교환(Circuit Switching)<a class="headerlink" href="#1-circuit-switching" title="Permanent link">&para;</a></h2>
+<h3 id="_4">일상 비유로 시작해요<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<p>회선 교환은 <strong>"전용 전화선을 예약하는 것"</strong>과 같습니다.</p>
+<p>옛날에 A 도시의 철수라는 사람이 B 도시의 영희에게 전화를 걸고 싶었어요.
+1. 철수가 영희의 번호를 누르면
+2. 교환국에서 "아, 이 사람 B 도시로 간다!"고 인식하고
+3. <strong>A 도시와 B 도시 사이의 신선을 하나 전용으로 연결해줬어요</strong>
+4. 통화 내내 이 선은 철수와 영희만 쓸 수 있었습니다
+5. 통화가 끝나면 그 선을 해제했어요</p>
+<p>이게 바로 회선 교환입니다!</p>
+<h3 id="_5">정확한 설명<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<p><strong>회선 교환</strong>은 다음과 같이 작동합니다:</p>
+<p><strong>통화 전 단계 (연결 설정)</strong>
+- 송신자가 수신자 번호를 누르면
+- 네트워크가 송신자에서 수신자까지 <strong>물리적인 경로를 찾아서 먼저 설정해요</strong>
+- 이 경로는 통화 중 <strong>점유 상태가 유지</strong>됩니다 (다른 사람이 쓸 수 없어요)</p>
+<p><strong>통화 중 (데이터 전송)</strong>
+- 설정된 경로를 따라 신호가 흘러갑니다
+- 중간에 경로가 바뀌지 않습니다 (안정적이에요!)
+- <strong>시간이 얼마나 걸리든 경로는 계속 점유되어 있어요</strong></p>
+<p><strong>통화 후 단계 (연결 해제)</strong>
+- 통화가 끝나면 경로를 해제합니다
+- 그제서야 다른 사람이 그 경로를 쓸 수 있어요</p>
+<h3 id="_6">구체적 예시로 확인해요<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<p><strong>경우 1: 성공적인 회선 교환</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>철수(A도시) → [A-B 교환국 간 전선 점유] → 영희(B도시)
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>1초: &quot;여보세요?&quot; → [신호 흐름] → &quot;네, 안녕하세요?&quot;
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>2초: &quot;요즘 어때?&quot; → [신호 흐름] → &quot;좋아요, 너는?&quot;
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>...
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>30초: &quot;그럼 안녕!&quot; → [신호 흐름] → &quot;안녕!&quot;
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>→ 연결 해제, 전선 반환
+</span></code></pre></div></p>
+<p><strong>경우 2: 여러 사람이 동시에 전화하려 할 때</strong>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>철수 → A도시-B도시 전선 (점유 중!)
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>민준 → 다른 A도시-B도시 전선 (새로운 전선 사용)
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>호영 → A도시-C도시 전선 (다른 도시니까 다른 전선 사용)
+</span></code></pre></div></p>
+<p>다행히 A도시와 B도시 사이에 여러 조의 전선이 있어서 동시 통화가 가능합니다!</p>
+<h3 id="_7">"만약 여기서 헷갈린다면..."<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p>💡 <strong>핵심만 기억하세요</strong>: 회선 교환은 <strong>통화 시작 전에 경로를 확정하고, 통화 중 계속 점유해둬요.</strong> 마치 영화관 예매처럼요!</p>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?
+- "회선 교환"이 무엇인지 한 문장으로 설명할 수 있나요?
+  - 예: "송수신자 간 경로를 미리 설정해서 통화 중 계속 점유하는 방식"
+- 할 수 있다면 👉 다음으로 넘어가세요! 잘하고 계세요! 💪
+- 아직 헷갈린다면 👉 위의 "일상 비유" 부분을 한 번 더 읽어보세요.</p>
+</blockquote>
+<hr />
+<h2 id="2-packet-switching">📚 핵심 개념 2: 패킷 교환(Packet Switching)<a class="headerlink" href="#2-packet-switching" title="Permanent link">&para;</a></h2>
+<h3 id="_8">일상 비유로 시작해요<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
+<p>패킷 교환은 <strong>"편지를 여러 조각으로 쪼개서 다양한 경로로 보내는 것"</strong>과 같습니다.</p>
+<p>여러분이 친구에게 20장짜리 편지를 보낸다고 해봅시다.
+1. 편지 20장을 한 봉투에 담지 않고
+2. <strong>5장씩 4개 봉투로 나눕니다</strong> (패킷화)
+3. 봉투 1번: "서울 경유 → 부산"
+4. 봉투 2번: "대구 경유 → 부산"
+5. 봉투 3번: "광주 경유 → 부산"
+6. 봉투 4번: "인천 경유 → 부산"
+7. 모든 봉투가 다른 경로로 부산에 도착합니다
+8. 친구가 받아서 1번부터 4번 순서로 조립하면 원래 편지가 되어요!</p>
+<p>이게 패킷 교환입니다!</p>
+<h3 id="_9">정확한 설명<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<p><strong>패킷 교환</strong>은 다음과 같이 작동합니다:</p>
+<p><strong>송신 단계</strong>
+- 데이터를 작은 단위(<strong>패킷</strong>)로 나눠요
+- 각 패킷에 "몇 번째인가", "최종 목적지는 어디인가" 같은 정보를 붙여요
+- 각 패킷이 <strong>독립적으로 경로를 찾아서</strong> 네트워크로 보내집니다</p>
+<p><strong>전송 단계</strong>
+- 각 패킷은 <strong>다양한 경로</strong>로 이동합니다
+- 전송 장비들이 패킷을 보면서 "아, 이건 목적지 B네! 이쪽으로 보내자"라고 판단해요
+- 네트워크 상황에 따라 다른 패킷은 다른 경로로 갈 수 있어요</p>
+<p><strong>수신 단계</strong>
+- 패킷들이 다양한 시간에 목적지에 도착합니다 (순서가 뒤바뀔 수도 있어요!)
+- 수신자는 "1번, 2번, 3번, 4번" 번호를 보면서 <strong>다시 정렬해요</strong>
+- 원래의 데이터가 복원됩니다</p>
+<h3 id="_10">구체적 예시로 확인해요<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>철수의 이메일 (1000글자) → 패킷화
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>패킷 1 (글자 1-250):   철수 → [라우터 A] → [라우터 B] → 영희
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>패킷 2 (글자 251-500): 철수 → [라우터 C] → [라우터 D] → 영희
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>패킷 3 (글자 501-750): 철수 → [라우터 A] → [라우터 C] → 영희
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>패킷 4 (글자 751-1000): 철수 → [라우터 D] → [라우터 B] → 영희
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>결과: 도착 순서는 1-4-2-3이지만, 번호를 보고 재정렬하면 원래 이메일이 돼요!
+</span></code></pre></div>
+<h3 id="_11">"만약 여기서 헷갈린다면..."<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p>💡 <strong>핵심만 기억하세요</strong>: 패킷 교환은 <strong>데이터를 쪼갠 후, 각 조각이 필요에 따라 다른 경로로 이동해요.</strong> 목적지에서 다시 맞춰요!</p>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?
+- "패킷"이 무엇인지 설명할 수 있나요?
+  - 예: "큰 데이터를 작은 단위로 쪼갠 조각"
+- "패킷 교환"의 핵심 특징 2개를 말할 수 있나요?
+  - "데이터를 쪼갠다" + "다양한 경로로 보낸다"
+- 할 수 있다면 👉 다음으로! 잘하셨어요! 💪
+- 아직 헷갈린다면 👉 위의 "일상 비유" 부분을 다시 읽어보세요.</p>
+</blockquote>
+<hr />
+<h2 id="3-vs">📚 핵심 개념 3: 회선 교환 vs 패킷 교환 비교<a class="headerlink" href="#3-vs" title="Permanent link">&para;</a></h2>
+<h3 id="_12">둘의 차이를 한눈에 봐요<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h3>
+<p><strong>회선 교환의 특징</strong></p>
+<ul>
+<li><strong>경로 설정</strong>: 통화 <strong>전에</strong> 경로를 먼저 정해요</li>
+<li><strong>자원 점유</strong>: 통화 중 그 경로는 <strong>계속 점유</strong> (다른 사람이 못 씀)</li>
+<li><strong>시간 예측</strong>: 경로가 이미 정해져 있어서 신호가 도착하는 시간이 <strong>예측 가능</strong>해요</li>
+<li><strong>신호 지연</strong>: 거의 없어요 (실시간!)</li>
+<li><strong>대역폭 낭비</strong>: 침묵하는 동안도 경로를 점유해서 <strong>낭비될 수 있어요</strong></li>
+</ul>
+<p><strong>패킷 교換의 특징</strong></p>
+<ul>
+<li><strong>경로 설정</strong>: 각 패킷이 <strong>필요할 때마다</strong> 경로를 찾아요</li>
+<li><strong>자원 공유</strong>: 경로를 점유하지 않아서 <strong>여러 사용자가 공유</strong> 가능</li>
+<li><strong>시간 예측</strong>: 패킷들이 다양한 경로로 이동해서 도착 시간이 <strong>불확실</strong>해요</li>
+<li><strong>신호 지연</strong>: 네트워크가 바쁘면 <strong>지연될 수 있어요</strong></li>
+<li><strong>대역폭 효율</strong>: 필요한 순간만 대역폭을 써서 <strong>효율적</strong>이에요</li>
+</ul>
+<h3 id="_13">어떤 상황에 뭘 쓸까요?<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h3>
+<p><strong>회선 교환이 좋은 경우:</strong>
+- 📞 전통 전화 통화 (실시간, 지연 없어야 함)
+- 🎥 화상통화 (영상이 끊기면 안 돼요)
+- 🎵 스트리밍 (안정적인 품질 필요)</p>
+<p><strong>패킷 교환이 좋은 경우:</strong>
+- 💬 이메일 송수신 (조금 늦어도 괜찮음)
+- 📄 파일 다운로드 (시간이 조금 걸려도 됨)
+- 🌐 웹 브라우징 (간헐적으로 데이터가 필요함)
+- 🎮 온라인 게임 (모든 게이머가 계속 데이터를 보냄)</p>
+<blockquote>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?
+- 회선 교환의 가장 큰 문제점이 뭔지 말할 수 있나요?
+  - 예: "통화 중 항상 경로를 점유해서 낭비가 생긴다"
+- 패킷 교환의 가장 큰 장점이 뭔지 말할 수 있나요?
+  - 예: "자원을 효율적으로 공유할 수 있다"
+- 할 수 있다면 👉 완벽해요! 💪
+- 아직 헷갈린다면 👉 위의 비교표를 한 번 더 읽으세요.</p>
+</blockquote>
+<hr />
+<h2 id="4-cell-switching-atm">📚 핵심 개념 4: 셀 교환(Cell Switching, ATM)<a class="headerlink" href="#4-cell-switching-atm" title="Permanent link">&para;</a></h2>
+<h3 id="_14">왜 새로운 방식이 필요했을까요?<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h3>
+<p>1990년대, 네트워크 기술자들이 고민했어요:</p>
+<ul>
+<li><strong>회선 교환</strong>: 실시간 통신은 좋은데, 자원을 너무 낭비해요</li>
+<li><strong>패킷 교환</strong>: 자원은 효율적인데, 음성 통화처럼 실시간이 필요한 데이터는 지연이 생겨요</li>
+</ul>
+<blockquote>
+<p>😕 "어? 둘의 장점을 합친 방식은 없을까?"</p>
+</blockquote>
+<p>그래서 만들어진 게 <strong>ATM(Asynchronous Transfer Mode)</strong>이고, 이건 <strong>셀 교환</strong> 방식을 쓰거든요!</p>
+<h3 id="_15">정확한 설명<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h3>
+<p><strong>셀 교환</strong>은 회선 교환과 패킷 교환의 <strong>"하이브리드"</strong>입니다.</p>
+<p><strong>패킷 교환을 빌려온 것</strong>
+- 데이터를 <strong>작은 단위(셀, 53바이트 고정)로</strong> 나눠요
+- 여러 사용자가 같은 경로를 <strong>공유</strong>할 수 있어요</p>
+<p><strong>회선 교환을 빌려온 것</strong>
+- 각 셀은 <strong>매우 빠르게</strong> 전송돼요
+- 셀의 크기가 <strong>고정</strong>이라서 처리하기 쉬워요 (패킷처럼 가변적이지 않음!)
+- 실시간 데이터에 가까운 성능을 낼 수 있어요</p>
+<h3 id="_16">구체적 예시로 확인해요<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>ATM 방식의 영상 전송:
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>1000바이트 영상 데이터
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>  ↓
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>19개의 53바이트 셀로 나눔 (각각 고정 크기!)
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>  ↓
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>빠른 속도로 순차 전송
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>  ↓
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>목적지에서 순서대로 조립
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>  ↓
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>원본 영상 복원 (지연 최소!)
+</span></code></pre></div>
+<p><strong>왜 53바이트일까요?</strong> (흥미로운 역사입니다!)
+- 유럽의 네트워크 기준: 64바이트 추천
+- 미국의 네트워크 기준: 32바이트 추천
+- 타협의 산물: 32 + 64를 합쳐서 2로 나누면... 48바이트
+- 헤더 정보 5바이트 추가
+- <strong>총 53바이트!</strong> (역사적 타협의 결과예요😊)</p>
+<h3 id="_17">"만약 여기서 헷갈린다면..."<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p>💡 <strong>핵심만 기억하세요</strong>: 셀 교환은 <strong>"고정 크기의 작은 패킷을 초고속으로 보내는 것"</strong>입니다. 패킷 교환의 효율성 + 회선 교환의 안정성!</p>
+<p>🔍 <strong>체크포인트</strong> | 여기까지 따라오셨나요?
+- ATM이 왜 만들어졌는지 설명할 수 있나요?
+  - 예: "회선 교환과 패킷 교환의 장점을 합치기 위해"
+- 셀의 특징 2개를 말할 수 있나요?
+  - "크기가 고정돼요(53바이트)" + "매우 빠르게 전송돼요"
+- 할 수 있다면 👉 대단해요! 💪
+- 아직 헷갈린다면 👉 위의 설명을 다시 읽으세요.</p>
+</blockquote>
+<hr />
+<h2 id="_18">🔧 직접 해봐요<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h2>
+<h3 id="1-vs">실습 1: 회선 교환 vs 패킷 교환 시뮬레이션<a class="headerlink" href="#1-vs" title="Permanent link">&para;</a></h3>
+<p><strong>이 실습의 목표</strong>: 두 방식이 어떻게 다르게 작동하는지 직접 그려보기</p>
+<p><strong>준비물</strong>: 종이, 펜, 약 10분</p>
+<p><strong>따라하기</strong> (천천히 한 단계씩!):</p>
+<p><strong>1단계: 회선 교환 그리기</strong></p>
+<p>종이에 다음을 그려보세요:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>A 도시                B 도시
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>철수  ━━━━━━━━━━━━━━━━  영희
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>      (전용 전선 독점!)
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>철수: &quot;안녕!&quot; → 영희까지 도착
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>영희: &quot;안녕!&quot; → 철수까지 도착
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>(이 과정에서 다른 사람은 이 전선을 못 씀!)
+</span></code></pre></div>
+<blockquote>
+<p>✅ 확인: 전용 경로가 통화 시작부터 끝까지 점유되는 모습이 보이나요?</p>
+</blockquote>
+<p><strong>2단계: 패킷 교환 그리기</strong></p>
+<p>같은 종이에 다음을 추가로 그려보세요:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>A 도시                B 도시
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>철수의 이메일을 3개 패킷으로 나눔:
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>패킷 1 ━━━┓
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>         ├━━━ 여러 경로로 동시에 이동 ━━━┓
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>패킷 2 ━━┫                            ├━━ 영희
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>         │                           │
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>패킷 3 ━━┛━━━━━━━━━━━━━━━━━━━━━━━━━┛
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>(여러 사람의 패킷이 같은 경로를 공유!)
+</span></code></pre></div>
+<blockquote>
+<p>✅ 확인: 여러 패킷이 다르게 이동하고, 도착 순서가 다를 수 있다는 게 보이나요?</p>
+</blockquote>
+<p><strong>3단계: 상황에 따라 뭘 쓸지 결정해보기</strong></p>
+<p>다음 상황들에서 회선 교환(C) 또는 패킷 교환(P)을 적으세요:</p>
+<ol>
+<li>실시간 화상통화 → <strong>C</strong> (지연하면 안 돼요!)</li>
+<li>이메일 전송 → <strong>P</strong> (시간이 조금 걸려도 괜찮아요)</li>
+<li>라디오 방송 → <strong>C</strong> (실시간!)</li>
+<li>파일 다운로드 → <strong>P</strong> (조금 늦어도 괜찮아요)</li>
+<li>온라인 게임 → <strong>C</strong> (아주 조금의 지연도 싫어해요!)</li>
+<li>SNS 피드 새로고침 → <strong>P</strong> (몇 초 늦어도 괜찮아요)</li>
+</ol>
+<blockquote>
+<p>✅ 확인: 각각을 선택한 이유를 스스로 설명할 수 있나요? (예: "화상통화는 지연이 생기면 불자연스러워서 C를 선택했어요")</p>
+</blockquote>
+<p>🎉 <strong>잘 하셨나요?</strong> 축하해요! 이제 여러분은 두 방식의 차이를 <strong>직관적으로</strong> 이해했습니다!</p>
+<hr />
+<h3 id="2">실습 2: 실생활 네트워크 관찰하기<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<p><strong>이 실습의 목표</strong>: 우리가 사용하는 서비스들이 실제로 어떤 교환 방식을 쓰는지 알아보기</p>
+<p><strong>준비물</strong>: 스마트폰이나 컴퓨터, 약 5분</p>
+<p><strong>따라하기</strong> (천천히 한 단계씩!):</p>
+<p><strong>1단계: 현재 사용하는 통신 앱 3개 찾기</strong></p>
+<p>지금 사용하는 앱 중에서 다음 3개를 찾으세요:
+- 1개: 실시간 음성 통신 (예: 카카오톡 통화, 전화)
+- 1개: 메시지 기반 (예: 카카오톡 채팅, 이메일)
+- 1개: 영상/음악 스트리밍 (예: 유튜브, 음악 스트리밍)</p>
+<blockquote>
+<p>✅ 확인: 각각 3개씩 찾으셨나요?</p>
+</blockquote>
+<p><strong>2단계: 각 앱이 뭘 쓸 것 같은지 예상해보기</strong></p>
+<p>각 앱 앞에 C(회선 교환) 또는 P(패킷 교환)를 적으세요:</p>
+<ul>
+<li>카카오톡 통화 → <strong>C</strong> (실시간, 지연 싫어함)</li>
+<li>카카오톡 채팅 → <strong>P</strong> (조금 늦어도 괜찮음)</li>
+<li>유튜브 → <strong>P</strong> (실은 패킷이에요! 하지만 보이는 건 연속이지요)</li>
+</ul>
+<blockquote>
+<p>✅ 확인: 왜 각각을 선택했는지 스스로 설명할 수 있나요?</p>
+<p>💡 <strong>흥미로운 사실</strong>: 유튜브는 패킷 교환을 쓰는데, 왜 끊기지 않게 보일까요? 
+답: 영상을 <strong>미리 다운로드</strong>해두기 때문입니다! (버퍼링, 기억하시죠?)</p>
+</blockquote>
+<p><strong>3단계: 지연 체험하기 (선택)</strong></p>
+<p>이메일을 자신에게 보내보세요. 받으면서:
+- 보낸 시간과 받은 시간의 차이를 확인하세요
+- 보통 몇 초에서 몇십 초 걸릴 거예요
+- 이게 패킷 교환의 "지연"입니다!</p>
+<blockquote>
+<p>✅ 확인: 얼마나 걸렸나요? 화상통화보다 이 정도 지연은 괜찮죠?</p>
+</blockquote>
+<p>🎉 <strong>잘 하셨나요?</strong> 축하해요! 이제 여러분은 <strong>자신의 통신 생활과 네트워크 기술을 연결</strong>할 수 있게 됐어요!</p>
+<hr />
+<h2 id="_19">❓ 자주 묻는 질문 &amp; 막혔을 때<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h2>
+<details><summary>Q. 회선 교환과 패킷 교환 중 더 좋은 건 뭔가요?</summary>
+
+좋은 질문이에요! **상황에 따라 다릅니다.**
+
+**회선 교환이 더 좋은 경우:**
+- 음성 통화처럼 **실시간성이 중요할 때**
+- 지연이 발생하면 **불자연스러울 때**
+- 안정적인 품질이 **매우 중요할 때**
+
+**패킷 교환이 더 좋은 경우:**
+- 이메일처럼 **조금의 지연을 허용할 때**
+- 여러 사용자가 **동시에 네트워크를 써야 할 때** (효율!)
+- 데이터 양이 **불규칙할 때** (영상 보다가 갑자기 텍스트)
+
+**현대 네트워크의 선택:**
+- **인터넷 기본**: 패킷 교환 (효율 때문)
+- **실시간 통화**: VoIP로 패킷 교환을 쓰지만 최적화함
+
+결론: **요즘엔 패킷 교환이 대세**, 하지만 특수한 경우엔 회선 교환도 아직 써요!
+
+</details>
+
+<details><summary>Q. 패킷이 도착 순서가 다르면 뒤죽박죽 되지 않나요?</summary>
+
+정말 좋은 질문이에요! 맞는 우려입니다.
+
+**그렇기 때문에 패킷마다 번호를 매겨요!**
+
+예시:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>패킷 1: [번호: 1] [내용: &quot;안녕&quot;] [다음: 2번]
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>패킷 2: [번호: 2] [내용: &quot;하세&quot;] [다음: 3번]  
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>패킷 3: [번호: 3] [내용: &quot;요!&quot;] [다음: 없음]
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>도착 순서가 3 → 1 → 2였어도
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>번호를 보고 1 → 2 → 3 순서로 정렬해서 &quot;안녕하세요!&quot;가 돼요!
+</span></code></pre></div>
+
+**현실에서 더 복잡해요:**
+- 시간 정보도 포함 (언제 보냈는지)
+- 체크섬도 포함 (손상되지 않았는지 확인)
+- 목적지 정보도 포함
+
+이런 정보들을 **헤더(Header)**라고 부르는데, 패킷의 앞부분에 붙어있어요!
+
+</details>
+
+<details><summary>Q. 그럼 요즘 전화는 회선 교환을 쓰나요, 패킷 교환을 쓰나요?</summary>
+
+시대가 변했어요!
+
+**옛날(1990년대):**
+- 전화: 회선 교환 (0번)
+- 인터넷: 패킷 교환 (ISP)
+
+**요즘(2020년대):**
+- 전화도 **패킷 교환**을 써요!
+- **VoIP(Voice over Internet Protocol)**라고 불러요
+- 음성을 패킷으로 쪼개서 인터넷으로 보냅니다
+- 예: 카카오톡, 라인, 스카이프 통화
+
+**그럼 왜 잘 작동하나요?**
+1. 음성 데이터를 매우 작은 패킷으로 나눔 (지연 최소화)
+2. 우선순위를 높게 설정 (VoIP 패킷부터 처리)
+3. 인터넷이 빨라져서 지연이 거의 없음
+
+결론: **현대의 전화는 사실 패킷 교환이에요!** 회선 교환은 낡은 기술이 되어가고 있습니다.
+
+</details>
+
+<details><summary>Q. ATM(셀 교환)은 지금도 쓰나요?</summary>
+
+좋은 질문이에요! **예와 아니오가 섞여있어요.**
+
+**아직 쓰는 곳:**
+- 📶 텔레콤 사업자들의 **백본 네트워크** (대형 통신사 간의 주요 연결)
+- 🏢 일부 기업 네트워크 (안정성이 필요한 경우)
+- 📡 일부 통신위성 시스템
+
+**쇠퇴하는 이유:**
+- 기술이 복잡해요 (설정하기 어려워)
+- 유지비가 비싸요
+- 새로운 기술(MPLS)이 더 유연해요
+
+**대체 기술:**
+- **MPLS(Multiprotocol Label Switching)**: ATM의 장점을 인터넷 기반으로 구현
+- 쉽게 말하면 "패킷 교환의 효율성 + 회선 교환의 안정성"을 **더 간단하게** 구현한 거예요
+
+결론: **ATM은 역사 속으로 사라져가고 있어요.** 하지만 그 철학(작은 고정 크기 단위 + 빠른 처리)은 MPLS에서 살아있습니다!
+
+</details>
+
+<details><summary>Q. 내 스마트폰의 통화는 지금 어떤 방식을 쓰고 있나요?</summary>
+
+**상황에 따라 다릅니다!**
+
+**WiFi 없이 통화할 때 (4G/5G):**
+- 통신사의 특별한 시스템 사용
+- 순수 패킷 교환은 아니고
+- 패킷 교환 위에 **QoS(Quality of Service)** 라는 우선순위 시스템을 얹음
+- 목표: "패킷처럼 효율적이면서도 회선처럼 안정적!"
+
+**WiFi에서 전화할 때 (VoIP):**
+- 순수 패킷 교환 (카카오톡, 라인처럼)
+
+**결론:** 최신 스마트폰 통화는 **회선과 패킷의 장점을 섞은 하이브리드** 방식이에요! 점점 더 패킷 교환 쪽으로 이동하는 중입니다.
+
+</details>
+
+<hr />
+<h2 id="_20">📌 이 장에서 배운 것 정리<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>🏆 <strong>오늘의 성취</strong>: 여러분은 이제 신호를 전달하는 <strong>근본적으로 다른 3가지 방식</strong>을 이해하고, 실제 통신이 어떻게 작동하는지 설명할 수 있게 되었어요!</p>
+</blockquote>
+<ul>
+<li>✅ <strong>회선 교환</strong>: 경로를 먼저 정해서 점유하는 방식 (안정적, 낭비 가능)</li>
+<li>✅ <strong>패킷 교환</strong>: 데이터를 쪼개서 다양한 경로로 보내는 방식 (효율적, 지연 가능)</li>
+<li>✅ <strong>셀 교환(ATM)</strong>: 둘의 장점을 합친 시도 (쇠퇴했지만 철학은 MPLS에서 살아있음)</li>
+<li>✅ <strong>현대 통신</strong>: 거의 모든 게 패킷 교환으로 이동 중 (음성도, 영상도!)</li>
+</ul>
+<hr />
+<h2 id="_21">🤔 스스로 점검해봐요<a class="headerlink" href="#_21" title="Permanent link">&para;</a></h2>
+<p>아래 질문에 "예"라고 답할 수 있다면, 다음 장으로 넘어가도 좋아요!</p>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> "회선 교환"을 일상적인 예시로 설명할 수 있나요? (예: 전용 차선 예약)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> "패킷 교환"과 회선 교환의 가장 큰 차이 1개를 말할 수 있나요?</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 어떤 상황에는 회선 교환이, 어떤 상황에는 패킷 교환이 좋은지 알고 있나요?</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> "셀 교환"이 왜 만들어졌는지 설명할 수 있나요?</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 직접 해봐요 실습 중 적어도 하나는 완료했나요?</li>
+</ul>
+<blockquote>
+<p>💡 <strong>1-2개가 아직 어렵다면?</strong> 
+- 괜찮아요! 해당 부분을 한 번 더 읽어보세요.
+- 특히 "일상 비유" 섹션을 다시 읽으면 도움이 됩니다.</p>
+<p>💡 <strong>전부 어렵다면?</strong>
+- 이 장을 처음부터 다시 읽어보세요.
+- 한 섹션씩 읽고 체크포인트를 꼭 확인하세요.
+- 천천히 해도 정말 괜찮아요!</p>
+</blockquote>
+<hr />
+<h2 id="_22">🚀 다음 장 미리보기<a class="headerlink" href="#_22" title="Permanent link">&para;</a></h2>
+<p>다음 장에서는 <strong>"신호의 합성 기술 - 다중화 기술"</strong>을 배워볼 거예요.</p>
+<p><strong>"다중화"</strong>가 뭐냐고요? 간단해요:</p>
+<blockquote>
+<p>여러 신호를 <strong>하나의 회선에 묶어서</strong> 동시에 보내는 기술입니다!</p>
+</blockquote>
+<p>예를 들어:
+- 📞 옛날 전화선 하나로 여러 사람이 통화했던 적이 있나요?
+- 📺 TV 방송도 하나의 주파수로 여러 채널을 보냈어요
+- 🌐 지금도 하나의 광케이블로 수백 개의 영상을 동시에 전송해요</p>
+<p><strong>다중화 없었으면:</strong>
+- 서울↔부산: 1개 전화선
+- 서울↔인천: 1개 전화선<br />
+- 서울↔대구: 1개 전화선
+- ... 끝없는 전선들! 📞📞📞📞📞</p>
+<p><strong>다중화 있으면:</strong>
+- 하나의 굵은 광케이블이 <strong>모든 걸 처리</strong>!</p>
+<p>오늘 배운 <strong>교환 방식(어떻게 경로를 정할까?)</strong>과 다음 장의 <strong>다중화(어떻게 여러 신호를 섞을까?)</strong>는 함께 작동하면서 현대 통신 네트워크를 만들어냅니다.</p>
+<p><strong>기대되시죠?</strong> 다음 장에서 뵙겠습니다! 😊</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 노용철TV | <a href='https://eduflow-greatsong.fly.dev/'>EduFlow</a>로 제작
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.indexes", "navigation.instant", "navigation.path", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+        <script src="../javascripts/mermaid-config.js"></script>
+      
+        <script src="../javascripts/scroll-progress.js"></script>
+      
+    
+  </body>
+</html>
